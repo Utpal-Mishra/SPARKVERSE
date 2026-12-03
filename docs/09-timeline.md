@@ -29,7 +29,10 @@ All times UTC. Source: Claude conversation timestamps and system records. Activi
 | 18:22 | Founder: Asana integration under Founder OS | Requirement | SPV-BIZ-REQ-006 |
 | ~18:30 | Asana project created: 30 workstreams, 56 records, 7 dependencies, verified | Sync | SPV-PM-LOG-001 |
 | 18:34 | Founder: record everything in Asana and GitHub | Requirement | SPV-BIZ-REQ-007 |
-| ~18:40 | Repository content prepared; push pending GitHub access | Sync | SPV-DOC-FEAT-002 |
+| 18:33:24 | Founder creates the GitHub repository (Initial commit `f6897cc`) | Setup | — |
+| ~18:36 | Repository content prepared and committed locally | Sync | SPV-DOC-FEAT-002 |
+| 18:35–18:52 | Four push attempts blocked: GitHub not linked, then repo not shared, then no write access | Sync issue | SPV-PM-LOG-001 |
+| 18:54 | Docs and website pushed; `main` fast-forwarded to `eac97f3` | Release | SPV-DOC-FEAT-002 |
 
 ## Upcoming (no dates approved)
 

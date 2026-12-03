@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | Asana | Tasks, decisions, dates (authoritative) | Connected | Per session |
 | Notion "Sparkverse Studio" | Production database | Connected | Per session; website reads Stories every 60 s |
-| GitHub `Utpal-Mishra/SPARKVERSE` | Docs and website source | Repository exists; Claude access pending | Manual push |
+| GitHub `Utpal-Mishra/SPARKVERSE` | Docs and website source (authoritative for code) | Connected, push enabled (2026-12-03 18:54 UTC) | Per session |
 | Claude artifacts | Blueprint doc, Studios website | Owned, private | — |
 | ChatGPT | Prompts P1, P2, P8 | Planned | — |
 | Google Flow / Veo 3.1 / Nano Banana Pro | Art and shots | Planned | — |
