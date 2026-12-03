@@ -145,6 +145,43 @@ h2.disp{font-size:clamp(40px,6vw,84px);margin:0 0 18px}
 .hero-c small{color:var(--c);font-weight:700;font-size:13px}
 .hero-c p{color:var(--mute);font-size:14px;margin:10px 0 0}
 .hero-c q{display:block;margin-top:10px;font-weight:700;font-size:14px}
+/* studio app */
+[hidden]{display:none!important}
+.studio{border:1px solid var(--line);border-radius:18px;background:var(--bg2);padding:clamp(16px,3vw,28px)}
+.pick{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:14px}
+.pick label{font-weight:700;color:var(--mute);font-size:14px}
+select,input[type=text],input[type=url],textarea{font:16px Manrope,sans-serif;background:#000;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;max-width:100%}
+select:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--live);outline-offset:2px}
+textarea{width:100%;resize:vertical;min-height:64px}
+#storySel{flex:1;min-width:220px}
+.stagebar{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;background:#000;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:14px}
+.stagebar>div:first-child{flex:1;min-width:240px}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:18px}
+.tab{background:none;border:0;color:var(--mute);font:700 15px Manrope,sans-serif;padding:12px 14px;min-height:44px;cursor:pointer;border-bottom:2px solid transparent}
+.tab[aria-selected=true]{color:var(--ink);border-color:var(--ink)}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:12px}
+.fields label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--mute);font-weight:700}
+.out{white-space:pre-wrap;background:#000;border:1px solid var(--line);border-radius:12px;padding:16px;min-height:60px;max-height:520px;overflow:auto;font:14px/1.6 Manrope,sans-serif;color:#dcdce2;margin-top:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.card{background:#000;border:1px solid var(--line);border-radius:14px;padding:16px}
+.card.in{border-color:#ffffff55}
+.card h5{font:900 24px/1 "Big Shoulders Display",sans-serif;text-transform:uppercase;margin:0 0 4px}
+.card pre{white-space:pre-wrap;font:13px/1.5 Manrope,sans-serif;color:#c9c9cf;background:var(--bg2);border-radius:8px;padding:10px;max-height:150px;overflow:auto}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+button.btn{font:700 15px Manrope,sans-serif;background:transparent;color:var(--ink);cursor:pointer}
+button.btn.pri{background:var(--ink);color:#000}
+.btn.sm{min-height:44px;padding:0 16px;font-size:14px}
+button.btn:disabled{opacity:.4;cursor:not-allowed;transform:none}
+.checks{display:grid;gap:4px;margin:6px 0 12px}
+.checks label{display:flex;gap:10px;align-items:center;min-height:40px;font-size:15px}
+.checks input{width:20px;height:20px;accent-color:var(--live);flex:none}
+.muted{color:var(--mute);font-size:14px}
+.muted a,.vres a{color:var(--live);font-weight:700}
+.studio h4{font:900 22px "Big Shoulders Display",sans-serif;text-transform:uppercase;margin:24px 0 8px}
+.vres,.vlist{margin-top:8px;font-size:14px;color:#c9c9cf}
+.toast{visibility:hidden;position:fixed;left:50%;bottom:20px;transform:translate(-50%,160px);background:var(--ink);color:#000;font-weight:700;padding:12px 18px;border-radius:12px;z-index:60;transition:transform .3s;max-width:min(92vw,560px)}
+.toast.show{visibility:visible;transform:translate(-50%,0)}.toast.bad{background:#ff9a9a}
+@media(max-width:700px){.fields{grid-template-columns:minmax(0,1fr)}}
 /* credits */
 footer{border-top:1px solid var(--line);text-align:center;padding:80px 18px 120px;overflow:hidden}
 .credits{height:260px;overflow:hidden;position:relative;mask-image:linear-gradient(transparent,#000 25%,#000 75%,transparent);-webkit-mask-image:linear-gradient(transparent,#000 25%,#000 75%,transparent)}
@@ -185,7 +222,7 @@ footer .disp{font-size:clamp(36px,6vw,64px);margin-top:30px}
 
 <nav>
   <a class="brand disp" href="#top">Sparkverse</a>
-  <div class="links"><a href="#formats">Formats</a><a href="#slate">Slate</a><a href="#line">Production</a><a href="#cast">Cast</a></div>
+  <div class="links"><a href="#formats">Formats</a><a href="#slate">Slate</a><a href="#line">Production</a><a href="#studio">Studio</a><a href="#cast">Cast</a></div>
 </nav>
 
 <header class="hero" id="top">
@@ -238,6 +275,24 @@ footer .disp{font-size:clamp(36px,6vw,64px);margin-top:30px}
   <div class="detail" id="detail" aria-live="polite"></div>
 </section>
 
+<section class="band" id="studio">
+  <p class="eyebrow reveal">The studio</p>
+  <h2 class="disp reveal">Production office</h2>
+  <p class="lede reveal">Pick a story and work it down the line: hooks and scripts, cast and voices, shots, then review and publish. Every change saves to your Notion studio.</p>
+  <div class="studio">
+    <div class="pick"><label for="storySel">Story</label><select id="storySel"></select><span class="pill" id="stPill"></span></div>
+    <div class="stagebar" id="stagebar"></div>
+    <div class="tabs" role="tablist" aria-label="Studio rooms">
+      <button class="tab" role="tab" data-tab="story">Story room</button><button class="tab" role="tab" data-tab="cast">Cast</button><button class="tab" role="tab" data-tab="shots">Shots</button><button class="tab" role="tab" data-tab="publish">Review and publish</button>
+    </div>
+    <div class="pane" id="pane-story" role="tabpanel"></div>
+    <div class="pane" id="pane-cast" role="tabpanel" hidden></div>
+    <div class="pane" id="pane-shots" role="tabpanel" hidden></div>
+    <div class="pane" id="pane-publish" role="tabpanel" hidden></div>
+    <p class="muted" style="margin-top:18px">Live editing needs this page open in Claude with Notion connected. Claude writing and ElevenLabs voices ask for your permission the first time.</p>
+  </div>
+</section>
+
 <section class="band" id="cast">
   <p class="eyebrow reveal">The cast</p>
   <h2 class="disp reveal">Unlikely heroes</h2>
@@ -251,6 +306,7 @@ footer .disp{font-size:clamp(36px,6vw,64px);margin-top:30px}
   <p style="color:var(--mute);font-size:13px">Sparkverse Studios · a studio of one, built with Notion, Google Flow, ElevenLabs and Canva</p>
 </footer>
 
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
 {
 const $=id=>document.getElementById(id);
@@ -351,7 +407,7 @@ function renderDetail(){
   <small style="color:var(--mute)">Stage ${i+1} of 12 · ${esc(s.status)} · ${Math.round((i+1)/12*100)}%</small></div>
   <div class="next"><b>Next action</b>${esc(NEXT[i])}${i<11?`<br><small style="color:var(--mute)">Then: ${esc(STAGES[i+1][0])}</small>`:""}${/^https:\/\//.test(s.url)?`<p style="margin:12px 0 0"><a href="${esc(s.url)}">Open in Notion</a></p>`:""}</div>`;
 }
-function renderAll(){renderTicker();renderPosters();renderStats();renderChips();renderGrid();renderDetail()}
+function renderAll(){renderTicker();renderPosters();renderStats();renderChips();renderGrid();renderDetail();renderStudio(false)}
 
 let io=null;
 function observe(){
@@ -361,9 +417,9 @@ function observe(){
 }
 
 document.addEventListener("click",e=>{
-  const t=e.target.closest(".tok");if(t){selId=t.dataset.id;document.querySelectorAll(".tok.sel").forEach(x=>x.classList.remove("sel"));t.classList.add("sel");renderDetail();return}
+  const t=e.target.closest(".tok");if(t){selId=t.dataset.id;document.querySelectorAll(".tok.sel").forEach(x=>x.classList.remove("sel"));t.classList.add("sel");renderDetail();renderStudio(true);return}
   const c=e.target.closest(".chip");if(c){filter=c.dataset.f;renderChips();renderGrid();return}
-  const p=e.target.closest(".poster");if(p){selId=p.dataset.go;filter="All";renderChips();renderGrid();renderDetail();$("line").scrollIntoView({behavior:reduce?"auto":"smooth"})}
+  const p=e.target.closest(".poster");if(p){selId=p.dataset.go;filter="All";renderChips();renderGrid();renderDetail();renderStudio(true);$("line").scrollIntoView({behavior:reduce?"auto":"smooth"})}
 });
 
 /* intro: countdown then studio logo, once per session */
@@ -374,16 +430,168 @@ if(reduce||seen){$("intro").remove()}else{
   let n=3;const tick=setInterval(()=>{n--;if(n>0){$("count").textContent=n}else{clearInterval(tick);$("leader").style.display="none";$("logo").classList.add("on");setTimeout(endIntro,1900)}},800);
 }
 
+/* ===== Studio app: Notion (database), Claude (writing), ElevenLabs (voices) ===== */
+const SL="Style: stylised 3D animated feature look, soft global illumination, rounded shapes, saturated but warm palette, expressive eyes, subtle subsurface skin, cinematic shallow depth of field, 24fps animated film. No text, no logos, no watermarks.";
+const CANON="Sparkverse is a family animated universe (all ages; Pixar warmth, Saturday-morning energy). Lumenhaven is a city of floating islands powered by the Prism Core, which shattered into 5 shards that chose 5 heroes: Pip Volt (10, inventor, Spark/electricity, rushes in; robot dog Bolt, Grandpa Rivet, rival Tess Turbo), Mossy (shy moss giant, Bloom/plants; Bea the bee courier, Old Willow), Kai Tide (otter captain, Tide/water, brags and won't ask for help; Shelly the hermit crab, Gulliver the seagull), Ember (tiny dragon chef, Flame, temper; Auntie Noodle the panda, Smudge the raccoon), Zia Starling (11, stargazer, Glow/light, doubts herself; Comet the space cat, Professor Hoot). Villain: Nullo, a polite grey fog that drains colour and sound; henchbot Static. Narrator: The Lamplighter. Rules: a shard works only when its hero acts for someone else; Nullo drains colour first and restoring colour is the victory beat; heroes never permanently lose; each solo series hides one Nullo clue; no real brands, places or people; no gore or mean humour; every story has a laugh, a heart moment and an action set-piece.";
+const FR={Sparks:"Spark (short video, 15-60 s, vertical 9:16): 0-2 s hook (impossible image or visible question), 2-10 s setup, 10-45 s escalation with 2-3 attempts, 45-55 s payoff with a twist, 55-60 s loop back to the first frame. One hero, no narrator.",
+Chain:"Chain part (60-90 s, vertical 9:16): 0-2 s 'Part N' plus a 2 s recap, 2-8 s new hook, 8-55 s one character's attempt, 55-70 s answer the previous part's question, 70-75 s cliffhanger cut to black. No narrator.",
+Saga:"Saga episode (3-8 min, 16:9): the Lamplighter's 'Previously...' (max 10 s), cold open, 5 s title sting, an A-plot that resolves, a B-plot advancing a Nullo clue, a heart moment, a cliffhanger, the Lamplighter's 'Next time...'. Close one loop, open a bigger one.",
+Spotlight:"Spotlight short film (3-10 min, 16:9): cold open with stakes, the want, rising trouble, midpoint turn, lowest point where colour drains (70%), the choice where the shard ignites (80%), payoff as colour returns, coda and post-credit sting."};
+const PROP={logline:"Logline",hook:"Opening hook",loop:"Open loop",payoff:"Payoff",cliff:"Cliffhanger",summary:"Summary"};
+const CHAR_DS="collection://42bd9955-580c-81d0-8a6d-000b354106f5",SHOT_DS="collection://42bd9955-580c-81ad-87f1-000b21ac129a";
+const P9=["Characters on-model in every shot","Voices match each character's saved voice","Hook in the first 5 seconds and a cliffhanger","Meaningfully different from the last 3 uploads","No glitches: extra fingers, melting faces, text artefacts","Thumbnail readable at phone size; title is honest","Altered or synthetic content disclosure set"];
+const ROLE_ORDER={Hero:0,Villain:1,Sidekick:2,Supporting:3};
+let mcpNs=null,sampleFn=null,chars=null,shotsFor=null,shots=[],studioFor=null,tab="story",lastOut={kind:"",text:""};
+const hexId=v=>{const m=String(v||"").replace(/-/g,"").match(/[0-9a-f]{32}/i);return m?m[0].toLowerCase():null};
+const dashed=h=>h?`${h.slice(0,8)}-${h.slice(8,12)}-${h.slice(12,16)}-${h.slice(16,20)}-${h.slice(20)}`:"";
+const yes=v=>v===true||v==="__YES__"||v==="Yes"||v==="true";
+const cur=()=>stories.find(s=>s.id===selId)||stories[0];
+function toast(m,bad){const t=$("toast");t.textContent=m;t.className="toast show"+(bad?" bad":"");clearTimeout(toast.h);toast.h=setTimeout(()=>{t.className="toast"},4800)}
+function why(e){const c=e&&e.code,sv=(e&&e.server)||"the connector";
+  if(c==="needs_reauth")return `Reconnect ${sv} in claude.ai Settings, Connectors.`;
+  if(c==="server_not_connected")return `Add ${sv} in claude.ai Settings, Connectors.`;
+  if(c==="selection_required")return `Choose which ${sv} connection to use when Claude asks.`;
+  if(c==="not_in_manifest")return "This page isn't allowed to use that connector in this view.";
+  if(c==="approval_required")return "This needs your approval. Press the button again and allow it.";
+  if(c==="blocked_by_policy")return "Your organisation's policy blocks this tool.";
+  if(c==="not_granted"||c==="capability_disabled"||c==="capability_removed")return "Connectors aren't available here. Open this page in Claude.";
+  if(c==="server_unavailable")return `${sv} didn't answer. Check Notion before trying again.`;
+  if(c==="tool_error")return `The tool reported a problem: ${String(e.message||"").slice(0,180)}`;
+  return `Something went wrong (${c||"error"}). Try again.`}
+async function call(server,tool,input){if(!mcpNs)throw{code:"not_granted"};const r=await mcpNs.callTool(server,tool,input,{cache:false});return r&&r.payload!==undefined?r.payload:r}
+async function updPage(id,props){if(!id)throw{code:"tool_error",message:"no Notion page for this item yet (showing snapshot data)."};await call("Notion","notion-update-page",{page_id:id,command:"update_properties",properties:props});mcpNs.invalidate("Notion").catch(()=>{})}
+async function setStage(i){const s=cur();const name=STAGES[i][0];try{await updPage(hexId(s.url),{Status:name});s.status=name;renderAll();toast(`${s.id} moved to ${name}`)}catch(e){toast(why(e),true)}}
+
+function renderStudio(force){const s=cur();if(!s)return;
+  $("storySel").innerHTML=stories.map(x=>`<option value="${esc(x.id)}"${x.id===s.id?" selected":""}>${esc(x.id)} · ${esc(x.title)}</option>`).join("");
+  const pill=$("stPill");pill.textContent=`${s.cat} · ${s.status}`;pill.style.background=colOf(s.cat);
+  document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===tab)));
+  document.querySelectorAll(".pane").forEach(p=>{p.hidden=p.id!=="pane-"+tab});
+  renderStageBar(s);
+  if(force||studioFor!==s.id){studioFor=s.id;renderTab()}}
+function renderStageBar(s){const i=stageNo(s.status);
+  $("stagebar").innerHTML=`<div><b>Stage ${i+1} of 12 · ${esc(s.status)}</b><div class="trk">${STAGES.map((_,k)=>`<i class="${k<i?"done":k===i?"now":""}" title="${esc(STAGES[k][0])}"></i>`).join("")}</div><small class="muted">Next: ${esc(NEXT[i])}</small></div>
+  <div class="btns">${i>0?`<button class="btn sm" data-act="back">Back to ${esc(STAGES[i-1][0])}</button>`:""}${i===8?`<button class="btn sm pri" data-act="gopub">Review and approve</button>`:i<11?`<button class="btn sm pri" data-act="fwd">Move to ${esc(STAGES[i+1][0])}</button>`:""}</div>`}
+function renderTab(){const s=cur();if(tab==="story")renderStoryPane(s);else if(tab==="cast")renderCast();else if(tab==="shots")loadShots(false);else renderPublish(s)}
+
+function renderStoryPane(s){$("pane-story").innerHTML=`<div class="fields">${Object.keys(PROP).map(k=>`<label>${PROP[k]}<textarea data-k="${k}" rows="2">${esc(s[k]||"")}</textarea></label>`).join("")}</div>
+  <div class="btns"><button class="btn sm" data-act="savef">Save fields to Notion</button></div>
+  <h4>Write with Claude</h4><p class="muted">Claude gets the universe canon, this story's format rules and the fields above. Nothing is saved until you add it.</p>
+  <div class="btns"><button class="btn sm" data-act="p1">Pitch 5 ideas (P1)</button><button class="btn sm" data-act="p2">Write script and shot list (P2)</button><button class="btn sm" data-act="page">Show the Notion page</button></div>
+  <pre class="out" id="out">Choose an action above.</pre><div class="btns" id="outBtns" hidden><button class="btn sm pri" data-act="saveout">Add to the story's Notion page</button><button class="btn sm" data-act="copyout">Copy</button></div>`}
+async function writeWith(kind){const s=cur(),out=$("out");if(!sampleFn){toast("Claude writing works when this page is open in Claude.",true);return}
+  $("outBtns").hidden=true;out.textContent="Thinking…";const fr=FR[s.cat]||"";
+  const p=kind==="p1"?`${CANON}\n\nFormat: ${fr}\n\nYou are head of story. Pitch 5 ideas for the ${s.cat} "${s.title}" (${s.id}). Current logline: ${s.logline||"none"}. For each idea give: title, one-line logline, the hero's flaw being tested, opening hook (first 2 seconds), open loop, set-piece, heart moment, payoff, cliffhanger${s.cat==="Saga"?", and the Nullo clue":""}. Make every idea different in location and story type. Plain text, numbered, no preamble.`
+   :`${CANON}\n\nFormat: ${fr}\n\nWrite ${s.id} "${s.title}". Logline: ${s.logline||"-"}. Opening hook: ${s.hook||"-"}. Open loop: ${s.loop||"-"}. Payoff: ${s.payoff||"-"}. Cliffhanger: ${s.cliff||"-"}. Target length: ${s.len||60} seconds, in shots of up to 8 seconds. Output, with no preamble: 1) a beat sheet following the format; 2) a Markdown shot table with columns Shot, Time, Location, Characters (max 3), Action (one visual beat), Camera, Dialogue (SPEAKER: line, max 12 words), SFX/Music, Transition (Colour Drain, Shard Flash, Hero Wipe, Match Look, Loop Cut or Iris to Shard); 3) narration lines, if the format uses a narrator; 4) a 2-sentence continuity summary.`;
+  try{const r=await sampleFn(p,{modelTier:"complex",onText:({text})=>{out.textContent=text}});out.textContent=r.text+(r.truncated?"\n\n[Answer was cut short.]":"");lastOut={kind,text:r.text};$("outBtns").hidden=false}
+  catch(e){out.textContent=(e&&e.text)||"";toast(e&&e.code==="not_granted"?"Claude writing isn't allowed in this view.":e&&e.code==="rate_limited"?"Claude is busy. Try again in a minute.":`Claude couldn't answer (${(e&&e.code)||"error"}).`,true)}}
+async function saveOut(){const s=cur();const d=new Date();const day=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+  try{const id=hexId(s.url);if(!id)throw{code:"tool_error",message:"no Notion page for this story."};
+    await call("Notion","notion-update-page",{page_id:id,command:"insert_content",position:{type:"end"},content:`## ${lastOut.kind==="p1"?"Pitch ideas":"Script and shot list"} (written with Claude, ${day})\n\n${lastOut.text}`});toast(`Added to ${s.id}'s Notion page`)}catch(e){toast(why(e),true)}}
+async function showPage(){const s=cur(),out=$("out");out.textContent="Loading the Notion page…";$("outBtns").hidden=true;
+  try{const p=await call("Notion","notion-fetch",{id:hexId(s.url)||""});const t=typeof p==="string"?p:String((p&&p.text)||"");out.textContent=t.replace(/<[^>]+>/g,"").replace(/\n{3,}/g,"\n\n").trim()||"The page is empty."}catch(e){out.textContent=why(e)}}
+async function saveFields(){const s=cur(),props={};document.querySelectorAll("#pane-story textarea[data-k]").forEach(t=>{props[PROP[t.dataset.k]]=t.value;s[t.dataset.k]=t.value});
+  try{await updPage(hexId(s.url),props);toast(`${s.id} fields saved to Notion`)}catch(e){toast(why(e),true)}}
+
+async function ensureChars(){if(chars)return chars;const p=await call("Notion","notion-query-data-sources",{data:{mode:"rows",data_source_url:CHAR_DS,filter_properties:["Name","Role","Shard","Image prompt","Voice","Voice ID","Ref status"],limit:100}});
+  chars=(rowsFrom(p)||[]).map(r=>({id:hexId(r.url),name:String(r.Name||""),role:String(r.Role||""),shard:String(r.Shard||""),prompt:String(r["Image prompt"]||""),voice:String(r.Voice||""),vid:String(r["Voice ID"]||""),ref:String(r["Ref status"]||"Not started")}));return chars}
+async function renderCast(){const s=cur(),pane=$("pane-cast");if(!mcpNs){pane.innerHTML=`<p class="muted">The cast loads from Notion when this page is open in Claude.</p>`;return}
+  if(!chars){pane.innerHTML=`<p class="muted">Loading the cast from Notion…</p>`;try{await ensureChars()}catch(e){pane.innerHTML=`<p class="muted">${esc(why(e))}</p><button class="btn sm" data-act="reloadcast">Try again</button>`;return}}
+  const inStory=new Set((s.chars||[]).map(hexId));const list=[...chars].sort((a,b)=>(inStory.has(b.id)-inStory.has(a.id))||((ROLE_ORDER[a.role]??9)-(ROLE_ORDER[b.role]??9)));
+  pane.innerHTML=`<p class="muted">${inStory.size?`The ${inStory.size} characters in ${esc(s.id)} come first. `:""}Copy a reference prompt into Nano Banana Pro in Google Flow, attach the sheet to the character in Notion, then set it to Locked. Choose an ElevenLabs voice for every speaking character.</p>
+  <div class="cards">${list.map(c=>`<article class="card${inStory.has(c.id)?" in":""}" data-cid="${esc(c.id||"")}"><h5>${esc(c.name)}</h5><small class="muted">${esc(c.role)} · ${esc(c.shard)}${inStory.has(c.id)?" · in this story":""}</small>
+  <pre>${esc(c.prompt.split("[STYLE LOCK]").join(SL))}</pre><div class="row"><button class="btn sm" data-act="copyprompt">Copy image prompt</button><select data-act2="ref" aria-label="Reference sheet status for ${esc(c.name)}">${["Not started","Generating","Locked"].map(o=>`<option${o===c.ref?" selected":""}>${o}</option>`).join("")}</select></div>
+  <p class="muted" style="margin:12px 0 0">Voice: ${esc(c.voice)}</p><div class="row"><input type="text" data-vid value="${esc(c.vid)}" placeholder="ElevenLabs voice ID" aria-label="Voice ID for ${esc(c.name)}" style="flex:1;min-width:150px"><button class="btn sm" data-act="findv">Find voices</button><button class="btn sm" data-act="savev">Save</button></div><div class="vlist"></div></article>`).join("")}</div>`}
+function voicesFrom(p){if(typeof p==="string"){try{p=JSON.parse(p)}catch(e){return[]}}const arr=Array.isArray(p)?p:(p&&(p.voices||p.results||p.data||p.items))||[];
+  return arr.filter(v=>v&&(v.voice_id||v.id)).map(v=>({id:String(v.voice_id||v.id),name:String(v.name||v.voice_id||v.id),desc:String(v.description||(v.labels&&typeof v.labels==="object"?Object.values(v.labels).join(", "):"")||"")}))}
+async function findVoices(card){const c=chars.find(x=>x.id===card.dataset.cid),box=card.querySelector(".vlist");box.textContent="Searching ElevenLabs…";
+  const words=c.voice.replace(/^NARRATOR\.\s*/i,"").split(/[^A-Za-z]+/).filter(w=>w.length>3).slice(0,3).join(" ");
+  try{let vs=voicesFrom(await call("ElevenLabs","creative_list_voices",{search:words,languages:["en"],page_size:8}));
+    if(!vs.length)vs=voicesFrom(await call("ElevenLabs","creative_list_voices",{languages:["en"],use_cases:["characters_animation"],page_size:8}));
+    if(!vs.length){box.textContent="No voices found. Paste a voice ID instead.";return}
+    box.innerHTML=`<select data-act2="pickv" aria-label="Choose a voice for ${esc(c.name)}"><option value="">Choose a voice…</option>${vs.map(v=>`<option value="${esc(v.id)}">${esc(v.name)}${v.desc?" · "+esc(v.desc.slice(0,60)):""}</option>`).join("")}</select>`}catch(e){box.textContent=why(e)}}
+
+async function loadShots(fresh){const s=cur(),pane=$("pane-shots");if(!mcpNs){pane.innerHTML=`<p class="muted">Shots load from Notion when this page is open in Claude.</p>`;return}
+  const sid=hexId(s.url);if(!sid){pane.innerHTML=`<p class="muted">This story has no Notion page yet.</p>`;return}
+  if(fresh||shotsFor!==s.id){pane.innerHTML=`<p class="muted">Loading shots from Notion…</p>`;
+    try{const p=await call("Notion","notion-query-data-sources",{data:{mode:"rows",data_source_url:SHOT_DS,filter_properties:["Shot","Shot no","Story","Action","Camera","Dialogue","SFX and music","Shot prompt","Aspect","Take status"],limit:100}});
+      const linked=r=>{let v=r.Story;if(typeof v==="string"){try{v=JSON.parse(v)}catch(e){v=[v]}}return(Array.isArray(v)?v:[]).some(x=>hexId(x)===sid)};
+      shots=(rowsFrom(p)||[]).filter(linked).map(r=>({id:hexId(r.url),name:String(r.Shot||""),no:Number(r["Shot no"])||0,action:String(r.Action||""),camera:String(r.Camera||""),dialogue:String(r.Dialogue||""),sfx:String(r["SFX and music"]||""),prompt:String(r["Shot prompt"]||""),aspect:String(r.Aspect||""),take:String(r["Take status"]||"To generate")})).sort((a,b)=>a.no-b.no);shotsFor=s.id}
+    catch(e){pane.innerHTML=`<p class="muted">${esc(why(e))}</p><button class="btn sm" data-act="reloadshots">Try again</button>`;return}}
+  if(cur().id!==s.id)return;
+  const done=shots.filter(x=>x.take==="Approved").length;
+  pane.innerHTML=shots.length?`<p class="muted">${done} of ${shots.length} shots approved. Copy each prompt into Google Flow (Ingredients to Video) with the listed references, then set its take status.</p><div class="cards">${shots.map(sh=>`<article class="card" data-sh="${esc(sh.id||"")}"><h5>Shot ${sh.no}</h5><small class="muted">${esc(sh.name)} · ${esc(sh.aspect)}</small><p style="margin:8px 0 0">${esc(sh.action)}</p><p class="muted" style="margin:4px 0">${esc(sh.camera)}${sh.sfx?" · "+esc(sh.sfx):""}</p>${sh.dialogue?`<p style="margin:6px 0"><b>${esc(sh.dialogue)}</b></p>`:""}<pre>${esc(sh.prompt.split("[STYLE LOCK]").join(SL))}</pre>
+  <div class="row"><button class="btn sm" data-act="copyshot">Copy prompt</button><select data-act2="take" aria-label="Take status for shot ${sh.no}">${["To generate","Generated","Retake","Approved"].map(o=>`<option${o===sh.take?" selected":""}>${o}</option>`).join("")}</select>${sh.dialogue?`<button class="btn sm" data-act="voice">Voice this line</button>`:""}</div><div class="vres"></div></article>`).join("")}</div>`
+  :`<p class="muted">No shots yet. Write the script and shot list in the Story room, then add the shots in Notion.</p>`}
+async function voiceLine(card,btn){const sh=shots.find(x=>x.id===card.dataset.sh),box=card.querySelector(".vres");
+  const m=sh.dialogue.match(/^([^:(]+?)\s*(?:\(([^)]*)\))?\s*:\s*(.+)$/);if(!m){box.textContent="Write the dialogue as NAME: line to voice it.";return}
+  const who=m[1].trim(),tag=(m[2]||"").trim(),line=m[3].trim().replace(/^["'“]|["'”]$/g,"");
+  try{await ensureChars()}catch(e){box.textContent=why(e);return}
+  const c=chars.find(x=>x.name.toLowerCase().split(" ")[0]===who.toLowerCase().split(" ")[0]);
+  if(!c||!c.vid){box.textContent=`Choose a voice for ${who} in the Cast room first.`;return}
+  if(btn.dataset.armed!=="1"){btn.dataset.armed="1";btn.textContent="Confirm: uses ElevenLabs credits";box.textContent=`Voice: ${c.name}. Line: ${(tag?`[${tag}] `:"")+line}`;return}
+  btn.disabled=true;box.textContent="Starting the take in ElevenLabs…";
+  try{const p=await call("ElevenLabs","creative_generate_speech",{prompt:(tag?`[${tag}] `:"")+line,model_id:"eleven_v4",voice_id:c.vid,generations_count:1});
+    const url=p&&typeof p==="object"?String(p.url||""):"";box.innerHTML=/^https:\/\//.test(url)?`Take started. <a href="${esc(url)}">Open it in ElevenLabs</a> to listen and download.`:"Take started. You'll find it in your ElevenLabs flows."}
+  catch(e){box.textContent=why(e)}finally{btn.disabled=false;btn.dataset.armed="";btn.textContent="Voice this line"}}
+
+function renderPublish(s){const ok=/^https:\/\//.test(s.yturl||"");
+  $("pane-publish").innerHTML=`<div class="fields"><label>YouTube title<input type="text" id="ytT" value="${esc(s.yttitle)}" maxlength="100"></label><label>Tags (comma-separated)<input type="text" id="ytG" value="${esc(s.tags)}"></label><label style="grid-column:1/-1">Description<textarea id="ytD" rows="6">${esc(s.ytdesc)}</textarea></label></div>
+  <div class="checks"><label><input type="checkbox" id="ytKids"${yes(s.kids)?" checked":""}> Made for kids (leave off: the audience is families, not under-13s only)</label><label><input type="checkbox" id="ytSyn"${yes(s.syn)?" checked":""}> Altered or synthetic content disclosed in YouTube Studio</label></div>
+  <div class="btns"><button class="btn sm" data-act="p8">Write title, description and tags with Claude (P8)</button><button class="btn sm" data-act="saveyt">Save to Notion</button></div><p class="muted" id="pinned"></p>
+  <h4>Review checklist</h4><div class="checks" id="p9">${P9.map((c,k)=>`<label><input type="checkbox" data-p9="${k}"> ${esc(c)}</label>`).join("")}</div>
+  <div class="btns"><button class="btn sm" data-act="toreview">Send to review</button><button class="btn sm pri" data-act="approve" id="approveBtn" disabled>Approve</button></div>
+  <h4>Publish</h4><p class="muted">First video: upload it yourself in <a href="https://studio.youtube.com">YouTube Studio</a> with the title, description, tags and thumbnail above, then paste the link here. Automatic upload through Make comes later.</p>
+  <div class="row"><input type="url" id="ytU" placeholder="https://youtu.be/…" aria-label="YouTube link" value="${esc(s.yturl)}" style="flex:1;min-width:220px"><button class="btn sm pri" data-act="published">Mark as published</button></div>${ok?`<p class="muted"><a href="${esc(s.yturl)}">Watch on YouTube</a></p>`:""}`}
+async function metaWith(){const s=cur();if(!sampleFn){toast("Claude writing works when this page is open in Claude.",true);return}
+  $("pinned").textContent="Claude is writing…";
+  try{const v=await sampleFn.json(`${CANON}\n\nWrite YouTube metadata for ${s.id} "${s.title}", a Sparkverse ${s.cat}. Logline: ${s.logline||"-"}. Opening hook: ${s.hook||"-"}. Return only JSON with keys: title (under 60 characters, curiosity without clickbait), description (about 120 words; end with one line inviting viewers to follow the Sparkverse), tags (10 tags, comma-separated string), pinned_comment (one question for viewers). Audience: families; not made for kids only.`,{modelTier:"default"});
+    if(v&&typeof v==="object"){if(v.title)$("ytT").value=String(v.title);if(v.description)$("ytD").value=String(v.description);if(v.tags)$("ytG").value=Array.isArray(v.tags)?v.tags.join(", "):String(v.tags);$("pinned").textContent=v.pinned_comment?`Pinned comment idea: ${String(v.pinned_comment)}`:""}else $("pinned").textContent="Claude's answer couldn't be read. Try again."}
+  catch(e){$("pinned").textContent="";toast(`Claude couldn't answer (${(e&&e.code)||"error"}).`,true)}}
+async function saveYT(){const s=cur();const props={"YouTube title":$("ytT").value,"YouTube description":$("ytD").value,"Tags":$("ytG").value,"Made for kids":$("ytKids").checked?"__YES__":"__NO__","Synthetic disclosure":$("ytSyn").checked?"__YES__":"__NO__"};
+  try{await updPage(hexId(s.url),props);Object.assign(s,{yttitle:props["YouTube title"],ytdesc:props["YouTube description"],tags:props.Tags,kids:props["Made for kids"],syn:props["Synthetic disclosure"]});toast("YouTube details saved to Notion")}catch(e){toast(why(e),true)}}
+async function markPublished(){const s=cur(),u=$("ytU").value.trim();
+  if(!/^https:\/\/(www\.)?(youtube\.com|youtu\.be)\//.test(u)){toast("Paste the full YouTube link, starting with https://",true);return}
+  try{await updPage(hexId(s.url),{"YouTube URL":u,Status:"Published"});s.yturl=u;s.status="Published";renderAll();renderTab();toast(`${s.id} is published`)}catch(e){toast(why(e),true)}}
+async function copy(t){try{await navigator.clipboard.writeText(t);toast("Copied")}catch(e){toast("Copy was blocked. Select the text and copy it instead.",true)}}
+
+$("storySel").addEventListener("change",e=>{selId=e.target.value;renderDetail();renderGrid();renderStudio(true)});
+$("studio").addEventListener("change",async e=>{const el=e.target;
+  if(el.matches("[data-p9]")){const all=[...document.querySelectorAll("[data-p9]")].every(x=>x.checked);$("approveBtn").disabled=!all;return}
+  const card=el.closest(".card");if(!card)return;
+  if(el.dataset.act2==="pickv"){card.querySelector("[data-vid]").value=el.value;return}
+  if(el.dataset.act2==="ref"){const c=chars.find(x=>x.id===card.dataset.cid);try{await updPage(c.id,{"Ref status":el.value});c.ref=el.value;toast(`${c.name}: reference ${el.value.toLowerCase()}`)}catch(err){el.value=c.ref;toast(why(err),true)}return}
+  if(el.dataset.act2==="take"){const sh=shots.find(x=>x.id===card.dataset.sh);try{await updPage(sh.id,{"Take status":el.value});sh.take=el.value;toast(`Shot ${sh.no}: ${el.value}`)}catch(err){el.value=sh.take;toast(why(err),true)}}});
+$("studio").addEventListener("click",async e=>{const tb=e.target.closest(".tab");if(tb){tab=tb.dataset.tab;renderStudio(true);return}
+  const b=e.target.closest("[data-act]");if(!b)return;const a=b.dataset.act,s=cur(),i=stageNo(s.status),card=b.closest(".card");
+  if(a==="fwd")return setStage(i+1);if(a==="back")return setStage(i-1);
+  if(a==="gopub"){tab="publish";return renderStudio(true)}
+  if(a==="savef")return saveFields();if(a==="p1"||a==="p2")return writeWith(a);if(a==="page")return showPage();
+  if(a==="saveout")return saveOut();if(a==="copyout")return copy(lastOut.text);
+  if(a==="reloadcast"){chars=null;return renderCast()}if(a==="reloadshots")return loadShots(true);
+  if(a==="copyprompt"){const c=chars.find(x=>x.id===card.dataset.cid);return copy(c.prompt.split("[STYLE LOCK]").join(SL))}
+  if(a==="findv")return findVoices(card);
+  if(a==="savev"){const c=chars.find(x=>x.id===card.dataset.cid),v=card.querySelector("[data-vid]").value.trim();try{await updPage(c.id,{"Voice ID":v});c.vid=v;toast(`${c.name}'s voice saved`)}catch(err){toast(why(err),true)}return}
+  if(a==="copyshot"){const sh=shots.find(x=>x.id===card.dataset.sh);return copy(sh.prompt.split("[STYLE LOCK]").join(SL))}
+  if(a==="voice")return voiceLine(card,b);
+  if(a==="p8")return metaWith();if(a==="saveyt")return saveYT();
+  if(a==="toreview")return setStage(8);
+  if(a==="approve"){if(!$("ytT").value.trim()){toast("Add a YouTube title before approving.",true);return}await saveYT();return setStage(9)}
+  if(a==="published")return markPublished()});
+(async()=>{try{sampleFn=window.claude&&window.claude.use?await window.claude.use("sample"):null}catch(e){sampleFn=null}})();
+
 renderAll();observe();
 const setSrc=(on,t)=>{$("dot").className="dot"+(on?" on":"");$("srcText").textContent=t};
 setSrc(false,"Snapshot of 3 Dec 2026 · connecting to Notion…");
 function rowsFrom(p){if(p==null)return null;if(typeof p==="string"){try{p=JSON.parse(p)}catch(e){return null}}if(Array.isArray(p))return p;if(Array.isArray(p.results))return p.results;if(p.structuredContent)return rowsFrom(p.structuredContent);if(Array.isArray(p.content)){for(const c of p.content){if(c&&c.type==="text"){const r=rowsFrom(c.text);if(r)return r}}}return null}
-function apply(rows){const next=rows.filter(r=>r&&r["Story ID"]&&r.Status).map(r=>({id:String(r["Story ID"]),title:String(r.Title||r["Story ID"]),cat:String(r.Category||"Saga"),status:String(r.Status),logline:String(r.Logline||""),url:String(r.url||"")}));
+function apply(rows){const next=rows.filter(r=>r&&r["Story ID"]&&r.Status).map(r=>{let ch=r.Characters;if(typeof ch==="string"){try{ch=JSON.parse(ch)}catch(e){ch=[ch]}}const t=k=>r[k]==null?"":String(r[k]);
+  return {id:t("Story ID"),title:t("Title")||t("Story ID"),cat:t("Category")||"Saga",status:t("Status"),logline:t("Logline"),url:t("url"),hook:t("Opening hook"),loop:t("Open loop"),payoff:t("Payoff"),cliff:t("Cliffhanger"),summary:t("Summary"),yttitle:t("YouTube title"),ytdesc:t("YouTube description"),tags:t("Tags"),yturl:t("YouTube URL"),kids:r["Made for kids"],syn:r["Synthetic disclosure"],len:Number(r["Length (sec)"])||0,chars:Array.isArray(ch)?ch:[]}});
   if(!next.length)return false;next.sort((a,b)=>a.id.localeCompare(b.id,undefined,{numeric:true}));stories=next;if(!stories.find(s=>s.id===selId))selId=stories[0].id;renderAll();return true}
 (async()=>{
   let mcp=null;try{mcp=window.claude&&window.claude.use?await window.claude.use("mcp"):null}catch(e){mcp=null}
+  mcpNs=mcp;renderStudio(true);
   if(!mcp){setSrc(false,"Snapshot of 3 Dec 2026 · open in Claude with Notion connected to go live");return}
-  try{mcp.watchTool("Notion","notion-query-data-sources",{data:{mode:"rows",data_source_url:DS,filter_properties:["Story ID","Title","Status","Category","Logline"],limit:100}},ev=>{
+  try{mcp.watchTool("Notion","notion-query-data-sources",{data:{mode:"rows",data_source_url:DS,filter_properties:["Story ID","Title","Status","Category","Logline","Opening hook","Open loop","Payoff","Cliffhanger","Summary","YouTube title","YouTube description","Tags","YouTube URL","Made for kids","Synthetic disclosure","Length (sec)","Characters"],limit:100}},ev=>{
     if(ev&&ev.type==="data"){const rows=rowsFrom(ev.result&&ev.result.payload!==undefined?ev.result.payload:ev.result);
       if(rows&&apply(rows))setSrc(true,`Live from Notion · ${new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"})}`);else setSrc(false,"Connected, but the Stories rows could not be read · showing snapshot")}
     else if(ev&&ev.type==="error")setSrc(false,"Notion could not be reached · showing last known positions")},{refetchInterval:60000})}

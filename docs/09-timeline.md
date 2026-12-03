@@ -34,6 +34,10 @@ All times UTC. Source: Claude conversation timestamps and system records. Activi
 | 18:35–18:52 | Four push attempts blocked: GitHub not linked, then repo not shared, then no write access | Sync issue | SPV-PM-LOG-001 |
 | 18:54 | Docs and website pushed; `main` fast-forwarded to `eac97f3` | Release | SPV-DOC-FEAT-002 |
 
+| 18:58 | Founder: develop the app, integrations, then first video and YouTube | Requirement | SPV-BIZ-REQ-008 |
+| ~19:00 | Decisions: app inside Claude; manual upload for video 1; Founder has Flow, ElevenLabs, Canva Pro, YouTube channel | Decision | SPV-ARCH-DEC-002 |
+| 19:06:03 | Studio app published (Notion, ElevenLabs, Claude); 19:06:31 shot filter fix | Release | SPV-DEV-FEAT-001 |
+
 ## Upcoming (no dates approved)
 
 - Lock reference sheets and voices → generate SV-000 shots → edit and package → review → Approved.

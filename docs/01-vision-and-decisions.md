@@ -21,6 +21,7 @@ Original tool plan: ChatGPT scripts, "Google Glow" video, "Evergen" audio, "Canv
 | SPV-BIZ-REQ-005 | 2026-12-03 18:03 / 18:06 | Replace emblem shards with 5 key elements of filmmaking; sync all crystal images | Delivered |
 | SPV-BIZ-REQ-006 | 2026-12-03 18:22 | Asana integration under Founder OS, with historical date reconciliation | Delivered |
 | SPV-BIZ-REQ-007 | 2026-12-03 18:34 | Record all discussions and plans in Asana and GitHub | Delivered |
+| SPV-BIZ-REQ-008 | 2026-12-03 18:58 | Develop the application, make integrations, update GitHub and Asana; then first video to YouTube | App delivered; video next |
 
 ## Decision log
 
@@ -36,6 +37,7 @@ Original tool plan: ChatGPT scripts, "Google Glow" video, "Evergen" audio, "Canv
 | 2026-12-03 18:03 | SPV-UX-FEAT-004 | Emblem: camera lens with Story, Cast, Camera, Sound, Edit. Headline "Five crafts. One universe." Supersedes crystal + shards. | Implemented |
 | 2026-12-03 18:06 | SPV-UX-FEAT-005 | Poster and cast crystals replaced with lenses and element badges. | Implemented |
 | 2026-12-03 18:22 | SPV-BIZ-REQ-006 | Adopt Founder OS v1.0 in Asana. | Implemented |
+| 2026-12-03 ~19:00 | SPV-ARCH-DEC-002 | Studio app runs inside Claude first (connectors, no keys); first video uploaded manually; hosted app later. | Founder |
 
 ## Open decisions (Founder)
 

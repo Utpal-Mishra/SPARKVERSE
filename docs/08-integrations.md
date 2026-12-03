@@ -8,9 +8,10 @@
 | Notion "Sparkverse Studio" | Production database | Connected | Per session; website reads Stories every 60 s |
 | GitHub `Utpal-Mishra/SPARKVERSE` | Docs and website source (authoritative for code) | Connected, push enabled (2026-12-03 18:54 UTC) | Per session |
 | Claude artifacts | Blueprint doc, Studios website | Owned, private | — |
-| ChatGPT | Prompts P1, P2, P8 | Planned | — |
+| Claude (`sample`) | Prompts P1, P2, P8 in the Studio app | Connected | On demand |
+| ChatGPT | Optional alternative for prompts | Not connected | — |
 | Google Flow / Veo 3.1 / Nano Banana Pro | Art and shots | Planned | — |
-| ElevenLabs | Voices, music, SFX | Connector available, unused | — |
+| ElevenLabs | Voices, music, SFX | Connected; used by the Studio app | On demand |
 | Canva | Thumbnails | Connector available, unused | — |
 | Make | Approved → YouTube | Planned, not built | — |
 | YouTube | Distribution | Not connected | — |

@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-03 (evening)
+
+### Added
+- Studio app (Production office) inside the website: stage bar, Story room, Cast, Shots, Review and publish.
+- Integrations: Notion read/write, Claude writing (P1, P2, P8), ElevenLabs voice search and line generation.
+- docs/10-studio-app.md.
+
+### Fixed
+- Shot loading: filter by story in the page (Notion connector can't filter on the relation).
+
 ## 2026-12-03
 
 ### Added

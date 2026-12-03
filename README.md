@@ -29,14 +29,16 @@ Five unlikely heroes, each with their own series, meet in crossover films, MCU-s
 | [`docs/07-research-and-risks.md`](docs/07-research-and-risks.md) | External evidence, risks, YouTube rules |
 | [`docs/08-integrations.md`](docs/08-integrations.md) | Tool register, Notion schema, Asana structure |
 | [`docs/09-timeline.md`](docs/09-timeline.md) | Chronological project history (UTC) |
-| [`website/index.html`](website/index.html) | Source of the Sparkverse Studios website |
+| [`docs/10-studio-app.md`](docs/10-studio-app.md) | The Studio app: rooms, integrations, limits |
+| [`website/index.html`](website/index.html) | Source of the Sparkverse Studios website and Studio app |
 | [`CHANGELOG.md`](CHANGELOG.md) | Release-style change log |
 
 ## Status (2026-12-03)
 
-- **Done:** blueprint, universe and cast, four formats, 12-stage pipeline, Notion studio (5 databases, templates, production board), studio website, Asana Founder OS project.
+- **Done:** Studio app (Notion, Claude and ElevenLabs integrations), blueprint, universe and cast, four formats, 12-stage pipeline, Notion studio (5 databases, templates, production board), studio website, Asana Founder OS project.
 - **In progress:** pilot `SV-000 "The Shattering"` — scripted, 8 shot prompts, at stage 3 of 12 (Cast selection).
-- **Not started:** reference art, voices, shot generation, Make upload automation, any YouTube upload.
+- **Next:** first video (SV-000): reference art, voices, shots, edit, manual YouTube upload.
+- **Not started:** Make upload automation.
 - **Open Founder decisions:** emblem Cast vs Light; crystal vs lens story lore; tool budget; Notion studio location.
 
 ## Stack
