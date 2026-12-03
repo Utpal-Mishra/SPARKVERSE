@@ -1,0 +1,47 @@
+# Vision, requirements and decisions
+
+All times UTC. Date accuracy: VERIFIED unless marked. Asana record IDs in brackets.
+
+## Founder vision [SPV-STR-REQ-001] — 2026-12-03 07:49
+
+Build animated short films the way a film studio works (scripting, casting, screening, development). Develop multiple characters, each with a dedicated 3–5 episode series, who come together in crossover movies — the MCU / Avengers model — with a Cocomelon-scale channel ambition (millions to billions of views).
+
+The platform should work like film development: a cast, existing stories, stories in development, independent and sequel films, each with a dedicated prompt. Prompts feed the tools that animate, voice, refine and thumbnail the video. When a story is complete and reviewed by the Founder, it uploads to YouTube automatically.
+
+Original tool plan: ChatGPT scripts, "Google Glow" video, "Evergen" audio, "Canvas" thumbnails — read as **Google Flow, ElevenLabs, Canva** (not corrected by the Founder).
+
+## Requirements
+
+| ID | Date | Requirement | Status |
+| --- | --- | --- | --- |
+| SPV-STR-REQ-001 | 2026-12-03 07:49 | Studio-style animated universe with prompts per item and auto-upload after review | Captured |
+| SPV-BIZ-REQ-002 | 2026-12-03 15:27 | Dedicated sections for short videos, short films, short series, series of short films; a pipeline deciding category, name, characters, script, voice-over, video, transitions, audio, narration, hooks; more creative | Delivered |
+| SPV-BIZ-REQ-003 | 2026-12-03 15:36 | An animation showing which production stage each story is in | Delivered |
+| SPV-BIZ-REQ-004 | 2026-12-03 15:44 | Black-background cinematic website, like a movie production studio site | Delivered |
+| SPV-BIZ-REQ-005 | 2026-12-03 18:03 / 18:06 | Replace emblem shards with 5 key elements of filmmaking; sync all crystal images | Delivered |
+| SPV-BIZ-REQ-006 | 2026-12-03 18:22 | Asana integration under Founder OS, with historical date reconciliation | Delivered |
+| SPV-BIZ-REQ-007 | 2026-12-03 18:34 | Record all discussions and plans in Asana and GitHub | In progress (GitHub access pending) |
+
+## Decision log
+
+| Date | ID | Decision | Authority |
+| --- | --- | --- | --- |
+| 2026-12-03 ~13:40 (partially verified) | SPV-STR-DEC-001 | First deliverable: studio blueprint. Audience: family / all ages ("made for kids" = No). Universe from scratch. | Founder |
+| 2026-12-03 ~13:45 | SPV-ARCH-DEC-001 | Tool stack (see README). Added character-art and edit steps; Shorts-first; human review gate; upload via an audited app (Make). | Agreed / planned |
+| 2026-12-03 ~13:45 | SPV-PRD-DEC-002 | Universe: Lumenhaven, Prism Core, 5 heroes, Nullo and Static. | Proposed, adopted |
+| 2026-12-03 14:53 | SPV-DATA-FEAT-001 | Notion is the studio database. | Implemented |
+| 2026-12-03 15:27 | SPV-PRD-DEC-003 | Four formats: Sparks, Spotlights, Chains, Sagas. Narrator The Lamplighter. | Implemented |
+| 2026-12-03 15:37 | SPV-ARCH-DES-001 | 12 production stages from Ideation to Published; Approved triggers upload. | Implemented |
+| 2026-12-03 15:44 | SPV-UX-FEAT-003 | Studio website on black, cinematic. | Implemented |
+| 2026-12-03 18:03 | SPV-UX-FEAT-004 | Emblem: camera lens with Story, Cast, Camera, Sound, Edit. Headline "Five crafts. One universe." Supersedes crystal + shards. | Implemented |
+| 2026-12-03 18:06 | SPV-UX-FEAT-005 | Poster and cast crystals replaced with lenses and element badges. | Implemented |
+| 2026-12-03 18:22 | SPV-BIZ-REQ-006 | Adopt Founder OS v1.0 in Asana. | Implemented |
+
+## Open decisions (Founder)
+
+| ID | Question | Recommendation |
+| --- | --- | --- |
+| SPV-PRD-DEC-005 | Keep **Cast** in the emblem, or swap to **Light**? | Keep Cast (matches the Cast selection stage) |
+| SPV-PRD-DEC-006 | Change the story's crystal Prism Core into a lens? | Decide before generating SV-000 shots |
+| SPV-FIN-REQ-001 | Monthly budget for Flow, ElevenLabs, Canva Pro, Make | Founder to set |
+| SPV-RSK-RISK-005 | Where should the Notion studio live? | Founder to name a location |

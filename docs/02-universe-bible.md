@@ -1,0 +1,82 @@
+# Universe bible
+
+## World
+
+**Lumenhaven** is a city of floating islands powered by the **Prism Core**. When the Core shatters, its 5 shards fall to 5 islands and each picks an unlikely hero. A grey fog called **Nullo** wants every shard, because it feeds on colour and sound.
+
+**Tone:** Pixar-style warmth with Saturday-morning energy. Every episode has one laugh-out-loud moment, one heart moment and one action set-piece. Audience: family, all ages. YouTube "made for kids": No.
+
+> Open decision SPV-PRD-DEC-006: the website now uses a camera-lens emblem; the story still describes a crystal Prism Core.
+
+## Style lock (paste into every image and video prompt)
+
+```
+Style: stylised 3D animated feature look, soft global illumination, rounded shapes, saturated but warm palette, expressive eyes, subtle subsurface skin, cinematic shallow depth of field, 24fps animated film. No text, no logos, no watermarks.
+```
+
+## Universe rules
+
+1. A shard gives power only when its hero acts for someone else.
+2. Nullo drains colour first; drained places turn grey and silent. Restoring colour is the visual victory beat.
+3. Heroes never permanently lose; setbacks carry into the next episode.
+4. Each solo series hides one clue about Nullo. All 5 clues pay off in the crossover film.
+5. No real-world brands, places or people. No peril aimed at real animals, no gore, no mean-spirited humour.
+6. Each solo series ends with a 5–10 second post-credit sting teasing another hero.
+
+## Heroes
+
+| Hero | Shard | Series | Flaw | Supporting cast | Colour | Catchphrase |
+| --- | --- | --- | --- | --- | --- | --- |
+| Pip Volt, 10, inventor | Spark | Pip & Bolt | Rushes in before thinking | Bolt, Grandpa Rivet, Tess Turbo | Yellow | "Spark it up!" |
+| Mossy, moss giant | Bloom | Mossy's Grove | Too shy to speak up | Bea, Old Willow | Green | "Little by little." |
+| Kai Tide, otter captain | Tide | Captain Kai | Brags, won't ask for help | Shelly, Gulliver | Blue | "Anchors away… wait, no, anchors DOWN!" |
+| Ember, tiny dragon chef | Flame | Ember's Kitchen | Temper sets things alight | Auntie Noodle, Smudge | Orange-red | "Order up!" |
+| Zia Starling, 11, stargazer | Glow | Zia and the Night Sky | Doubts herself | Comet, Professor Hoot | Purple | "Look up." |
+| Nullo, villain | — | All series | Cannot feel joy, so steals it | Static (henchbot) | Grey | "I'll take them all." |
+
+Narrator: **The Lamplighter** — never fully seen, carries the last fragment of the Core. Opens and closes every Saga.
+
+## Character master prompts
+
+Each prompt ends with `[STYLE LOCK]`. Use with Nano Banana Pro; save the result as the character's reference sheet.
+
+### Heroes and villains
+
+| Character | Image prompt | Voice (ElevenLabs Voice Design) |
+| --- | --- | --- |
+| Pip Volt | CHARACTER SHEET, Pip Volt: 10-year-old girl inventor, curly copper hair in a high puff, oversized yellow lightning-bolt goggles on forehead, freckles, gap-toothed grin, navy overalls with tool pockets, yellow sneakers, one mechanical glove that crackles with small blue sparks. Turnaround: front, 3/4, side, back, plus 4 expressions (excited, determined, worried, laughing). Neutral grey background. | Bright, fast-talking 10-year-old girl, slightly raspy, enthusiastic, British accent, rises in pitch when excited. |
+| Mossy | CHARACTER SHEET, Mossy: 3-metre gentle giant made of mossy stone, round body, small flowers and mushrooms growing on shoulders, big shy amber eyes, tiny leaf sprouting from head, moves slowly, hands like smooth river stones. Turnaround plus 4 expressions (shy, happy, scared, brave). Neutral grey background. | Deep, soft, slow, warm male voice, gentle rumble, long pauses, speaks quietly. |
+| Kai Tide | CHARACTER SHEET, Kai Tide: young sea otter standing upright, brown fur with cream belly, oversized blue captain's coat with gold buttons, tricorn hat with a seashell badge, wooden spyglass on belt, cocky grin. Turnaround plus 4 expressions (boastful, panicked, sheepish, heroic). Neutral grey background. | Energetic teenage boy, playful pirate swagger, quick comic timing, voice cracks when panicking. |
+| Ember | CHARACTER SHEET, Ember: tiny dragon the size of a cat, orange-red scales, cream belly, stubby wings too small to fly, oversized white chef's hat, little striped apron, tail tip glows like a coal when angry. Turnaround plus 4 expressions (proud, furious, embarrassed, delighted). Neutral grey background. | Small, fiery, sassy young female voice, quick temper, warm laugh, slight crackle. |
+| Zia Starling | CHARACTER SHEET, Zia Starling: 11-year-old girl, dark brown skin, long braids with tiny glowing star beads, oversized purple hoodie covered in constellation patterns, round glasses, brass telescope on her back. Turnaround plus 4 expressions (curious, unsure, amazed, determined). Neutral grey background. | Thoughtful, calm 11-year-old girl, soft but clear, gets quietly excited about facts. |
+| Nullo | CHARACTER SHEET, Nullo: swirling grey fog creature with two hollow white eyes and a thin crescent smile, drains colour from anything it touches, leaving grey edges. Spooky but not scary for children. Turnaround plus 4 expressions (amused, hungry, furious, retreating). | Whispery, echoing, theatrical, polite and creepy, never shouts. |
+| Static | CHARACTER SHEET, Static: clumsy henchbot with an old TV for a head showing glitchy faces, spindly legs, antenna that sparks. Comic relief. Turnaround plus 4 expressions (nervous, smug, panicked, dizzy). | Robotic, glitchy, nervous, repeats words. |
+| The Lamplighter | CHARACTER SHEET, The Lamplighter: mysterious tall figure in a long patched coat and wide hat, face always in soft shadow, carrying an old lantern holding the last tiny fragment of the Prism Core, glowing warm gold. Mostly seen from behind or in silhouette. | Narrator. Warm, unhurried storyteller, gentle gravel, a smile in the voice, British accent. |
+
+### Supporting cast
+
+| Character | Image prompt (short) | Voice |
+| --- | --- | --- |
+| Bolt | Small boxy robot dog from scrap metal, one floppy antenna ear, headlight eyes, spring tail, scuffed yellow paint | Beeps and barks only |
+| Grandpa Rivet | Kind elderly inventor, bushy white moustache, monocle, leather apron, cardigan with elbow patches | Warm, gravelly, chuckles often |
+| Tess Turbo | 10-year-old rival inventor, sleek red jumpsuit, rocket backpack, high ponytail, confident smirk | Confident, quick, competitive |
+| Bea | Tiny chatty bumblebee courier with satchel and postman cap | Fast, buzzy, cheerful |
+| Old Willow | Ancient talking willow, gentle face in the bark, fireflies | Slow, wise, elderly woman |
+| Shelly | Sensible hermit crab first mate in a teacup shell, reading glasses, clipboard | Dry, deadpan, exasperated |
+| Gulliver | Scruffy seagull lookout with sailor scarf, one eye squinting | Loud, squawky, distracted |
+| Auntie Noodle | Round cheerful panda with a noodle cart, flour apron, chopsticks in bun | Warm, motherly, loud laugh |
+| Smudge | Mischievous raccoon dishwasher, rubber gloves, soapy towel | Sly, playful, mumbles |
+| Comet | Space cat with star-speckled dark blue fur and glowing comet tail | Purrs and meows only |
+| Professor Hoot | Scholarly moon owl, silver feathers, half-moon spectacles, tiny cap | Precise, pompous, kind |
+
+## Locations
+
+| Location | Island | Prompt (P4) |
+| --- | --- | --- |
+| The Prism Core | Lumenhaven Centre | Giant faceted rainbow crystal floating above a circular stone plaza, light beams to distant islands, sunset |
+| Pip's Workshop | Sparkford | Cluttered inventor's workshop in a converted lighthouse, copper pipes, half-built robots, yellow accents |
+| Greenhollow Grove | Greenhollow | Lush quiet forest island, glowing giant mushrooms, mossy boulders, fireflies, ancient willow |
+| The Driftwood | Tidewater Isle | Patched pirate ship with blue sail on a turquoise lagoon spilling off the island as a waterfall |
+| Auntie Noodle's Night Market | Emberside | Lantern-lit night market on a warm volcanic island, red noodle cart with striped awning |
+| Starreach Observatory | Starreach | Domed observatory on the highest island, brass telescope, purple constellation sky |
+| The Grey Drift | Nullo Fog | Island street drained to greyscale, grey fog, one edge still in vivid colour |

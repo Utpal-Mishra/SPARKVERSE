@@ -1,0 +1,23 @@
+# Changelog
+
+## 2026-12-03
+
+### Added
+- Studio Blueprint: universe, cast, stack, release model, prompt library, slate, automation plan.
+- Notion studio: Characters, Locations, Series & Films, Stories, Shots databases; hub page.
+- Four formats with formulas and hook banks; 4 story templates with 12 production stations.
+- 12 production stages with Stage no, Progress and Next action; Production line board.
+- First Chain "The Grey Door" (5 parts), Sparks SP-01–03, narrator The Lamplighter.
+- Sparkverse Studios website (`website/index.html`): intro countdown, hero emblem, ticker, formats, slate posters, live production line, cast, credits.
+- Asana Founder OS project with 30 workstreams.
+- This repository's documentation.
+
+### Changed
+- Story stages renamed from Idea/Scripted… to the 12-stage production line.
+- Website moved from indigo tracker to a black cinematic studio site.
+- Emblem: crystal and five shards → camera lens with Story, Cast, Camera, Sound, Edit; headline "Five crafts. One universe."
+- Slate posters and cast cards: crystal diamonds → lens apertures and element badges.
+
+### Fixed
+- Notion Progress formula failing on a not-yet-saved dependency.
+- Website text overflow at phone width.

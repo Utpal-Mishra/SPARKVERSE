@@ -1,0 +1,39 @@
+# Project timeline
+
+All times UTC. Source: Claude conversation timestamps and system records. Activity before 2026-12-03 07:49 is **UNKNOWN** (earlier ChatGPT conversations not provided).
+
+## 2026 · Q4 · December · Week 49 · Thursday 3 December
+
+| Time | Event | Type | Record |
+| --- | --- | --- | --- |
+| 07:49 | Founder describes the animated universe, platform and tools | Requirement | SPV-STR-REQ-001 |
+| 07:50 | Three scoping questions asked (deliverable, audience, characters) | Discussion | — |
+| ~13:40 | Founder answers: blueprint first, family audience, from scratch | Decision | SPV-STR-DEC-001 |
+| ~13:40 | Research: Veo 3.1 Ingredients, YouTube policy, upload API | Research | SPV-RES-EVD-001 |
+| ~13:40–13:55 | Studio Blueprint written: stack, universe, cast, release model, pipeline, prompts, slate, automation, growth, 30-day plan | Deliverable | SPV-UX-FEAT-001 |
+| 14:53 | Founder: "Develop next steps" | Requirement | — |
+| 14:53–14:57 | Notion studio built: hub, 5 databases, 18 characters, 7 locations, 8 series, 23 stories, 8 SV-000 shots | Build | SPV-DATA-FEAT-001 |
+| 15:27 | Founder: four format sections and production pipeline | Requirement | SPV-BIZ-REQ-002 |
+| 15:28–15:35 | Formats (Sparks, Spotlights, Chains, Sagas), Production Pipeline page, 4 templates, The Grey Door, 3 Sparks, The Lamplighter | Build | SPV-PRD-DEC-003, SPV-ARCH-DES-001 |
+| 15:36 | Founder: show which stage every story is in | Requirement | SPV-BIZ-REQ-003 |
+| ~15:37 | Bug: Progress formula rejected; fixed by adding Stage no first | Bug | SPV-QA-BUG-001 |
+| 15:37–15:39 | 12 stages, formulas, Production line board | Build | SPV-AUT-FEAT-002 |
+| 15:38:55 | Animated tracker v1 published | Release | SPV-UX-FEAT-002 |
+| 15:44 | Founder: black cinematic studio website | Requirement | SPV-BIZ-REQ-004 |
+| 15:46–15:47 | Phone-width overflow fixed | Bug | SPV-QA-BUG-002 |
+| 15:48:19 | Sparkverse Studios website published | Release | SPV-UX-FEAT-003 |
+| 18:03 | Founder: rethink symbols as 5 elements of filmmaking | Requirement | SPV-BIZ-REQ-005 |
+| 18:04:57 | Lens + five crafts emblem published | Release | SPV-UX-FEAT-004 |
+| 18:06 | Founder: sync all crystal images | Requirement | SPV-BIZ-REQ-005 |
+| 18:07:09 | Posters and cast badges updated | Release | SPV-UX-FEAT-005 |
+| 18:22 | Founder: Asana integration under Founder OS | Requirement | SPV-BIZ-REQ-006 |
+| ~18:30 | Asana project created: 30 workstreams, 56 records, 7 dependencies, verified | Sync | SPV-PM-LOG-001 |
+| 18:34 | Founder: record everything in Asana and GitHub | Requirement | SPV-BIZ-REQ-007 |
+| ~18:40 | Repository content prepared; push pending GitHub access | Sync | SPV-DOC-FEAT-002 |
+
+## Upcoming (no dates approved)
+
+- Lock reference sheets and voices → generate SV-000 shots → edit and package → review → Approved.
+- Build and test the Make upload automation.
+- Pitch remaining Saga episodes.
+- Milestones: SV-000 published; FILM-01 Prism Rising (proposed ~month 6 after launch).
