@@ -1,6 +1,6 @@
 # Phase 1 slate
 
-Snapshot 2026-12-03. Authoritative and live: Notion `Stories` database.
+Snapshot 2026-12-04. Authoritative and live: Notion `Stories` database.
 
 | ID | Title | Format | Stage | Logline |
 | --- | --- | --- | --- | --- |
@@ -27,6 +27,10 @@ Snapshot 2026-12-03. Authoritative and live: Notion `Stories` database.
 | ZN-102–104 | (pitch with P1) | Saga | Ideation | Arc: Zia trusts herself. |
 | TU-01 | Steam Team | Spotlight | Ideation | Fire and water save the noodle festival. |
 | FILM-01 | Prism Rising | Spotlight | Ideation | The 5 clues lead to Nullo's lair; the heroes combine shards. |
+| RT-01 | Pip in Wonderland | Retold | Ideation | What if Pip fell down the rabbit hole with a toolbox, and tried to fix Wonderland? (Carroll, 1865) |
+| RT-02 | Mossy and the Emerald Road | Retold | Ideation | What if the shy giant had to be the one who talks to the Wizard? (Baum, 1900 book) |
+| RT-03 | Kai of the Greenwood | Retold | Ideation | What if Robin Hood was an otter who wouldn't let his crew help? (medieval ballads) |
+| RT-04 | The Academy of Sparks | Retold | Ideation | What if the five heroes were first-years at a school for shard-users? (generic trope) |
 
 ## Pilot script — SV-000 "The Shattering" (60 s, 9:16)
 

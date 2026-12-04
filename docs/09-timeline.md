@@ -38,6 +38,18 @@ All times UTC. Source: Claude conversation timestamps and system records. Activi
 | ~19:00 | Decisions: app inside Claude; manual upload for video 1; Founder has Flow, ElevenLabs, Canva Pro, YouTube channel | Decision | SPV-ARCH-DEC-002 |
 | 19:06:03 | Studio app published (Notion, ElevenLabs, Claude); 19:06:31 shot filter fix | Release | SPV-DEV-FEAT-001 |
 
+## 2026-12-04 (Europe/London)
+
+| Time | Event | Type | Record |
+| --- | --- | --- | --- |
+| 15:33 | Founder: keep crystal Prism Core and Cast; approves voice design for Pip and Nullo | Decision | SPV-PRD-DEC-005, -006, SPV-PRD-TASK-003 |
+| ~15:35 | Founder approves preview lines; Nullo voice designed (3 previews); Pip design blocked by ElevenLabs safety filter (child-age description) | Production | SPV-PRD-TASK-003 |
+| by 15:42 | Founder saves Nullo voice "Depth" (`tgyJK3qFTiZpGefKfFTS`); written to Notion | Production | SPV-PRD-TASK-003 |
+| 15:42 | Founder: add a category for animated versions of real movies with a twist | Requirement | SPV-BIZ-REQ-009 |
+| ~15:44 | Decision: Retold = public domain + genre tropes only | Decision | SPV-PRD-DEC-007 |
+| ~15:44 | Notion: Retold option, Source story, Rights check, template, RT-01–04 | Implementation | SPV-PRD-FEAT-006 |
+| 15:45:30 | Website and Studio app republished with Retold | Release | SPV-PRD-FEAT-006 |
+
 ## Upcoming (no dates approved)
 
 - Lock reference sheets and voices → generate SV-000 shots → edit and package → review → Approved.

@@ -31,19 +31,20 @@ Original tool plan: ChatGPT scripts, "Google Glow" video, "Evergen" audio, "Canv
 | 2026-12-03 ~13:45 | SPV-ARCH-DEC-001 | Tool stack (see README). Added character-art and edit steps; Shorts-first; human review gate; upload via an audited app (Make). | Agreed / planned |
 | 2026-12-03 ~13:45 | SPV-PRD-DEC-002 | Universe: Lumenhaven, Prism Core, 5 heroes, Nullo and Static. | Proposed, adopted |
 | 2026-12-03 14:53 | SPV-DATA-FEAT-001 | Notion is the studio database. | Implemented |
-| 2026-12-03 15:27 | SPV-PRD-DEC-003 | Four formats: Sparks, Spotlights, Chains, Sagas. Narrator The Lamplighter. | Implemented |
+| 2026-12-03 15:27 | SPV-PRD-DEC-003 | Four formats: Sparks, Spotlights, Chains, Sagas (fifth, Retold, added 2026-12-04). Narrator The Lamplighter. | Implemented |
 | 2026-12-03 15:37 | SPV-ARCH-DES-001 | 12 production stages from Ideation to Published; Approved triggers upload. | Implemented |
 | 2026-12-03 15:44 | SPV-UX-FEAT-003 | Studio website on black, cinematic. | Implemented |
 | 2026-12-03 18:03 | SPV-UX-FEAT-004 | Emblem: camera lens with Story, Cast, Camera, Sound, Edit. Headline "Five crafts. One universe." Supersedes crystal + shards. | Implemented |
 | 2026-12-03 18:06 | SPV-UX-FEAT-005 | Poster and cast crystals replaced with lenses and element badges. | Implemented |
 | 2026-12-03 18:22 | SPV-BIZ-REQ-006 | Adopt Founder OS v1.0 in Asana. | Implemented |
 | 2026-12-03 ~19:00 | SPV-ARCH-DEC-002 | Studio app runs inside Claude first (connectors, no keys); first video uploaded manually; hosted app later. | Founder |
+| 2026-12-04 15:33 | SPV-PRD-DEC-005 | Keep **Cast** in the emblem. | Founder |
+| 2026-12-04 15:33 | SPV-PRD-DEC-006 | Keep the crystal Prism Core in the story; the lens stays the studio emblem only. | Founder |
+| 2026-12-04 ~15:44 | SPV-PRD-DEC-007 | Fifth format **Retold**: public-domain classics and generic movie-genre tropes retold with our heroes and one what-if twist. Copyrighted films (e.g. Harry Potter) excluded because of copyright-strike risk. | Founder |
 
 ## Open decisions (Founder)
 
 | ID | Question | Recommendation |
 | --- | --- | --- |
-| SPV-PRD-DEC-005 | Keep **Cast** in the emblem, or swap to **Light**? | Keep Cast (matches the Cast selection stage) |
-| SPV-PRD-DEC-006 | Change the story's crystal Prism Core into a lens? | Decide before generating SV-000 shots |
 | SPV-FIN-REQ-001 | Monthly budget for Flow, ElevenLabs, Canva Pro, Make | Founder to set |
 | SPV-RSK-RISK-005 | Where should the Notion studio live? | Founder to name a location |

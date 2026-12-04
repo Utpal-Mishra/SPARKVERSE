@@ -13,7 +13,7 @@
    COLOUR and TYPE: pure black, white, the five shard colours as the only light; Big Shoulders Display + Manrope
    LAYOUT: fixed nav, full-bleed hero, ticker, formats, slate posters, live production line, cast, credits */
 :root{color-scheme:dark;--bg:#000;--bg2:#0b0b0d;--bg3:#141418;--ink:#f5f5f2;--mute:#9a9aa3;--line:#26262c;
---spark:#ffd23f;--spot:#ff8a3d;--chain:#ff5fa2;--saga:#a88bff;--bloom:#4fe08a;--tide:#3fb6ff;--live:#5ee6a8}
+--spark:#ffd23f;--spot:#ff8a3d;--chain:#ff5fa2;--saga:#a88bff;--bloom:#4fe08a;--tide:#3fb6ff;--live:#5ee6a8;--retold:#2fe0c8}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
@@ -73,12 +73,12 @@ h2.disp{font-size:clamp(40px,6vw,84px);margin:0 0 18px}
 .reveal{opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
 .reveal.in{opacity:1;transform:none}
 /* formats */
-.fmts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.fmt{position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:26px 22px 24px;overflow:hidden;transition:transform .35s,border-color .35s;min-height:300px;display:flex;flex-direction:column}
+.fmts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.fmt{container-type:inline-size;position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:26px 22px 24px;overflow:hidden;transition:transform .35s,border-color .35s;min-height:300px;display:flex;flex-direction:column}
 .fmt::before{content:"";position:absolute;inset:auto -30% -60% -30%;height:80%;background:radial-gradient(closest-side,var(--c),transparent);opacity:.25;transition:opacity .4s,transform .6s}
 .fmt:hover{transform:translateY(-6px);border-color:var(--c)}
 .fmt:hover::before{opacity:.55;transform:translateY(-10%)}
-.fmt h3{font-size:clamp(32px,3.1vw,44px);margin:14px 0 4px;color:var(--c)}
+.fmt h3{font-size:clamp(18px,12.5cqi,40px);white-space:nowrap;margin:14px 0 4px;color:var(--c)}
 .fmt .what{font-weight:700}
 .fmt p{color:var(--mute);font-size:15px;margin:10px 0 auto}
 .fmt .spec{position:relative;font-size:13px;color:#c9c9cf;margin-top:18px;border-top:1px solid var(--line);padding-top:12px}
@@ -125,7 +125,7 @@ h2.disp{font-size:clamp(40px,6vw,84px);margin:0 0 18px}
 .film::before{content:"";position:absolute;inset:3px 0;background:repeating-linear-gradient(90deg,#3a3a42 0 6px,transparent 6px 16px);animation:film 1.2s linear infinite}
 .tok{position:relative;z-index:1;border:0;cursor:pointer;font:800 12px Manrope,sans-serif;padding:6px 10px;border-radius:6px;color:#000;min-height:30px;white-space:nowrap;box-shadow:0 0 18px -4px currentColor;animation:bob 3s ease-in-out infinite}
 .tok.sel{outline:2px solid var(--ink);outline-offset:3px}
-.Sparks{background:var(--spark);color:#000}.Spotlight{background:var(--spot)}.Chain{background:var(--chain)}.Saga{background:var(--saga)}
+.Sparks{background:var(--spark);color:#000}.Spotlight{background:var(--spot)}.Chain{background:var(--chain)}.Saga{background:var(--saga)}.Retold{background:var(--retold);color:#000}
 .empty{color:#3d3d45;font-size:12px;margin:auto}
 .detail{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:22px;margin-top:18px;border:1px solid var(--line);border-radius:16px;padding:24px;background:var(--bg2)}
 .detail h3{font-size:40px;margin:8px 0}
@@ -203,7 +203,7 @@ footer .disp{font-size:clamp(36px,6vw,64px);margin-top:30px}
 @keyframes marquee{to{transform:translateX(-50%)}}
 @keyframes film{to{transform:translateX(16px)}}
 @keyframes roll{from{transform:translateY(260px)}to{transform:translateY(-100%)}}
-@media(max-width:980px){.hero{grid-template-columns:minmax(0,1fr);text-align:left}.core{max-width:440px;grid-row:1}.fmts,.posters{grid-template-columns:repeat(2,minmax(0,1fr))}.cast{grid-template-columns:repeat(3,minmax(0,1fr))}.detail{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:980px){.hero{grid-template-columns:minmax(0,1fr);text-align:left}.core{max-width:440px;grid-row:1}.fmts,.posters{grid-template-columns:repeat(2,minmax(0,1fr))}.fmts>.fmt:last-child{grid-column:1/-1}.cast{grid-template-columns:repeat(3,minmax(0,1fr))}.detail{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){nav .links{display:none}.core{max-width:280px}.hero{padding-top:84px}.poster .txt{left:12px;right:12px;bottom:12px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats .stat:first-child{grid-column:1/-1}.cast{grid-template-columns:repeat(2,minmax(0,1fr))}.posters{gap:12px}.line{grid-template-columns:86px repeat(12,minmax(116px,1fr))}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}#intro{display:none}}
 </style>
@@ -229,7 +229,7 @@ footer .disp{font-size:clamp(36px,6vw,64px);margin-top:30px}
   <div class="reveal">
     <div class="kicker"><span class="rec"></span><span id="heroKick">Now in production</span></div>
     <h1 class="disp">Five crafts.<br>One <em>universe.</em></h1>
-    <p>Sparkverse Studios makes animated Sparks, Chains, Sagas and Spotlights set in Lumenhaven, a city of floating islands whose light is being stolen by a grey fog called Nullo.</p>
+    <p>Sparkverse Studios makes animated Sparks, Chains, Sagas, Spotlights and Retold tales set in Lumenhaven, a city of floating islands whose light is being stolen by a grey fog called Nullo.</p>
     <div class="btns"><a class="btn pri" href="#line">Watch the production line</a><a class="btn" href="#slate">See the slate</a></div>
   </div>
   <div class="core" aria-hidden="true">
@@ -253,7 +253,7 @@ footer .disp{font-size:clamp(36px,6vw,64px);margin-top:30px}
 <section class="band" id="formats">
   <p class="eyebrow reveal">The four formats</p>
   <h2 class="disp reveal">Every story has a shape</h2>
-  <p class="lede reveal">Sparks make people curious, Chains make them binge, Sagas make them subscribe, and Spotlights are the events that pay it all off.</p>
+  <p class="lede reveal">Sparks make people curious, Chains make them binge, Sagas make them subscribe, Spotlights are the events that pay it all off, and Retold puts our heroes inside the stories everyone already knows.</p>
   <div class="fmts" id="fmts"></div>
 </section>
 
@@ -317,14 +317,15 @@ const NEXT=["Pitch with P1, then greenlight","Pick the cast and lock reference s
 const CATS=[["Sparks","Sparks","Short videos","var(--spark)","15 to 60 sec · vertical","One question, one answer, a twist. Built to make strangers curious about a hero."],
 ["Chain","Chains","Short series","var(--chain)","60 to 90 sec parts · vertical","Every part answers one question and asks a bigger one, then cuts to black."],
 ["Saga","Sagas","Series of short films","var(--saga)","3 to 8 min episodes","Previously, a full story, a cliffhanger, next time. Close one loop, open a bigger one."],
-["Spotlight","Spotlights","Short films","var(--spot)","3 to 20 min · events","A complete emotional arc. Team-ups, specials and the crossover films."]];
+["Spotlight","Spotlights","Short films","var(--spot)","3 to 20 min · events","A complete emotional arc. Team-ups, specials and the crossover films."],
+["Retold","Retold","Classic tales, our twist","var(--retold)","3 to 6 min · plus a 60 sec cut","Stories everyone knows, with our heroes in the lead and one big what-if. Public-domain classics and movie-genre tropes only."]];
 const colOf=c=>(CATS.find(x=>x[0]===c)||[])[3]||"var(--mute)";
 const DS="collection://42bd9955-580c-8134-a2f1-000ba99b7036";
 const SNAP=[["SV-000","The Shattering","Sparks","Cast selection"],["SP-01","What's Inside Mossy?","Sparks","Ideation"],["SP-02","Cooking Without Fire","Sparks","Ideation"],["SP-03","Never Let Pip Fix Your Toaster","Sparks","Ideation"],
 ["GD-01","The Door That Wasn't There","Chain","Ideation"],["GD-02","Battering Ram","Chain","Ideation"],["GD-03","Melt It","Chain","Ideation"],["GD-04","Read the Signs","Chain","Ideation"],["GD-05","Knock Knock","Chain","Ideation"],
 ["PB-101","Spark It Up","Saga","Greenlit"],["PB-102","Static Shock","Saga","Ideation"],["PB-103","Blackout","Saga","Ideation"],["PB-104","Grey Lightning","Saga","Ideation"],["MG-101","The Quiet Giant","Saga","Ideation"],["MG-102","MG-102 (pitch with P1)","Saga","Ideation"],["MG-103","MG-103 (pitch with P1)","Saga","Ideation"],["MG-104","MG-104 (pitch with P1)","Saga","Ideation"],
 ["CK-101","Man Overboard","Saga","Ideation"],["CK-102","CK-102 (pitch with P1)","Saga","Ideation"],["CK-103","CK-103 (pitch with P1)","Saga","Ideation"],["CK-104","CK-104 (pitch with P1)","Saga","Ideation"],["EK-101","Too Hot to Handle","Saga","Ideation"],["EK-102","EK-102 (pitch with P1)","Saga","Ideation"],["EK-103","EK-103 (pitch with P1)","Saga","Ideation"],["EK-104","EK-104 (pitch with P1)","Saga","Ideation"],
-["ZN-101","Falling Star","Saga","Ideation"],["ZN-102","ZN-102 (pitch with P1)","Saga","Ideation"],["ZN-103","ZN-103 (pitch with P1)","Saga","Ideation"],["ZN-104","ZN-104 (pitch with P1)","Saga","Ideation"],["TU-01","Steam Team","Spotlight","Ideation"],["FILM-01","Prism Rising","Spotlight","Ideation"]]
+["ZN-101","Falling Star","Saga","Ideation"],["ZN-102","ZN-102 (pitch with P1)","Saga","Ideation"],["ZN-103","ZN-103 (pitch with P1)","Saga","Ideation"],["ZN-104","ZN-104 (pitch with P1)","Saga","Ideation"],["TU-01","Steam Team","Spotlight","Ideation"],["FILM-01","Prism Rising","Spotlight","Ideation"],["RT-01","Pip in Wonderland","Retold","Ideation"],["RT-02","Mossy and the Emerald Road","Retold","Ideation"],["RT-03","Kai of the Greenwood","Retold","Ideation"],["RT-04","The Academy of Sparks","Retold","Ideation"]]
 .map(([id,title,cat,status])=>({id,title,cat,status,logline:"",url:""}));
 const SLATE=[["SV-000","A Sparkverse Spark","var(--spark)","Origin · 60 sec"],["PB-101","Pip & Bolt · Episode 1","var(--saga)","Saga · 4 min"],["GD-01","The Grey Door · Part 1","var(--chain)","Chain · 5 parts"],["FILM-01","The first crossover film","var(--spot)","Spotlight · 18 min"]];
 const ELEM={Spark:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',Bloom:'<path d="M5 19C5 11 11 5 19 5c0 8-6 14-14 14z"/><path d="M5 19l8-8"/>',Tide:'<path d="M3 10c3-3 6 3 9 0s6 3 9 0"/><path d="M3 15c3-3 6 3 9 0s6 3 9 0"/>',Flame:'<path d="M12 3c3 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-5 3-7 1 2 1 3 3 4 0-3 0-5 0-8z"/>',Glow:'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.3l6-.7z"/>',Villain:'<path d="M3 12c2-4 5-6 9-6s7 2 9 6c-2 4-5 6-9 6s-7-2-9-6z"/><circle cx="12" cy="12" r="2.2"/>'};
@@ -352,7 +353,7 @@ $("lens").innerHTML=`<g transform="translate(300 300)"><circle r="${R+14}" fill=
 <circle class="glow" r="${r+10}" fill="url(#g0)"/><circle r="${r-6}" fill="#fff" opacity=".9" class="glow"/><g class="iris">${blades.join("")}</g>
 <circle r="${R+1}" fill="none" stroke="#0b0b0d" stroke-width="6"/><circle r="${R+14}" fill="none" stroke="url(#cr)" stroke-opacity=".35" stroke-width="1.5"/></g>`}
 
-$("fmts").innerHTML=CATS.map(([k,name,what,c,spec,p],i)=>`<article class="fmt reveal" style="--c:${c};transition-delay:${i*.08}s"><span class="n">Format ${i+1} of 4</span><h3 class="disp">${name}</h3><div class="what">${what}</div><p>${p}</p><div class="spec">${spec}<br><span id="fc-${k}">0</span> stories on the line</div></article>`).join("");
+$("fmts").innerHTML=CATS.map(([k,name,what,c,spec,p],i)=>`<article class="fmt reveal" style="--c:${c};transition-delay:${i*.08}s"><span class="n">Format ${i+1} of ${CATS.length}</span><h3 class="disp">${name}</h3><div class="what">${what}</div><p>${p}</p><div class="spec">${spec}<br><span id="fc-${k}">0</span> stories on the line</div></article>`).join("");
 $("castGrid").innerHTML=HEROES.map(([n,s,c,d,q],i)=>`<article class="hero-c reveal" style="--c:${c};transition-delay:${i*.06}s"><div class="em"><svg viewBox="-32 -32 64 64" aria-hidden="true"><circle r="28" fill="${c}" fill-opacity=".14" stroke="${c}" stroke-opacity=".55"/><circle class="halo" r="28" fill="none" stroke="${c}" style="animation-delay:${i*.6}s"/><g class="ic" transform="translate(-14.4 -14.4) scale(1.2)" fill="none" stroke="${c}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ELEM[s]||""}</g></svg></div><h4>${n}</h4><small>${s}</small><p>${d}</p><q>${q}</q></article>`).join("");
 $("roll").innerHTML=[["Created by","You"],["Head of story","ChatGPT, prompt P1 and P2"],["Character art","Nano Banana Pro"],["Animation","Google Flow · Veo 3.1"],["Voices and music","ElevenLabs"],["Narrated by","The Lamplighter"],["Thumbnails","Canva"],["Production office","Notion"],["Distribution","Make · YouTube"],["Villain","Nullo, as himself"]].map(([a,b])=>`<p>${a}<b>${b}</b></p>`).join("");
 
@@ -436,7 +437,8 @@ const CANON="Sparkverse is a family animated universe (all ages; Pixar warmth, S
 const FR={Sparks:"Spark (short video, 15-60 s, vertical 9:16): 0-2 s hook (impossible image or visible question), 2-10 s setup, 10-45 s escalation with 2-3 attempts, 45-55 s payoff with a twist, 55-60 s loop back to the first frame. One hero, no narrator.",
 Chain:"Chain part (60-90 s, vertical 9:16): 0-2 s 'Part N' plus a 2 s recap, 2-8 s new hook, 8-55 s one character's attempt, 55-70 s answer the previous part's question, 70-75 s cliffhanger cut to black. No narrator.",
 Saga:"Saga episode (3-8 min, 16:9): the Lamplighter's 'Previously...' (max 10 s), cold open, 5 s title sting, an A-plot that resolves, a B-plot advancing a Nullo clue, a heart moment, a cliffhanger, the Lamplighter's 'Next time...'. Close one loop, open a bigger one.",
-Spotlight:"Spotlight short film (3-10 min, 16:9): cold open with stakes, the want, rising trouble, midpoint turn, lowest point where colour drains (70%), the choice where the shard ignites (80%), payoff as colour returns, coda and post-credit sting."};
+Spotlight:"Spotlight short film (3-10 min, 16:9): cold open with stakes, the want, rising trouble, midpoint turn, lowest point where colour drains (70%), the choice where the shard ignites (80%), payoff as colour returns, coda and post-credit sting.",
+Retold:"Retold short film (3-6 min, 16:9, plus a 60 s vertical cut): a non-canon Lamplighter's Tale. Lamplighter opens with 'You know this story. You don't know this version.' (max 10 s); the classic moment everyone recognises with a Sparkverse hero in the lead (0-15%); the what-if twist breaks the story (15-25%); familiar beats, each bent by the hero's flaw (25-70%); the classic ending fails and the hero's lesson finds a new one (70-90%); Lamplighter closes the book and hints at the next tale. Source must be public domain (e.g. Alice, Oz book, Robin Hood, King Arthur, myths, fairy tales) or a generic genre trope; never use real film titles, character names, spells, songs, logos or film-specific designs. No Nullo clue."};
 const PROP={logline:"Logline",hook:"Opening hook",loop:"Open loop",payoff:"Payoff",cliff:"Cliffhanger",summary:"Summary"};
 const CHAR_DS="collection://42bd9955-580c-81d0-8a6d-000b354106f5",SHOT_DS="collection://42bd9955-580c-81ad-87f1-000b21ac129a";
 const P9=["Characters on-model in every shot","Voices match each character's saved voice","Hook in the first 5 seconds and a cliffhanger","Meaningfully different from the last 3 uploads","No glitches: extra fingers, melting faces, text artefacts","Thumbnail readable at phone size; title is honest","Altered or synthetic content disclosure set"];
@@ -481,7 +483,7 @@ function renderStoryPane(s){$("pane-story").innerHTML=`<div class="fields">${Obj
   <pre class="out" id="out">Choose an action above.</pre><div class="btns" id="outBtns" hidden><button class="btn sm pri" data-act="saveout">Add to the story's Notion page</button><button class="btn sm" data-act="copyout">Copy</button></div>`}
 async function writeWith(kind){const s=cur(),out=$("out");if(!sampleFn){toast("Claude writing works when this page is open in Claude.",true);return}
   $("outBtns").hidden=true;out.textContent="Thinking…";const fr=FR[s.cat]||"";
-  const p=kind==="p1"?`${CANON}\n\nFormat: ${fr}\n\nYou are head of story. Pitch 5 ideas for the ${s.cat} "${s.title}" (${s.id}). Current logline: ${s.logline||"none"}. For each idea give: title, one-line logline, the hero's flaw being tested, opening hook (first 2 seconds), open loop, set-piece, heart moment, payoff, cliffhanger${s.cat==="Saga"?", and the Nullo clue":""}. Make every idea different in location and story type. Plain text, numbered, no preamble.`
+  const p=kind==="p1"?`${CANON}\n\nFormat: ${fr}\n\nYou are head of story. Pitch 5 ideas for the ${s.cat} "${s.title}" (${s.id}). Current logline: ${s.logline||"none"}. For each idea give: title, one-line logline, the hero's flaw being tested, opening hook (first 2 seconds), open loop, set-piece, heart moment, payoff, cliffhanger${s.cat==="Saga"?", and the Nullo clue":""}${s.cat==="Retold"?", the public-domain source (title, author, year) or generic trope, and the one-line what-if twist":""}. Make every idea different in location and story type. Plain text, numbered, no preamble.`
    :`${CANON}\n\nFormat: ${fr}\n\nWrite ${s.id} "${s.title}". Logline: ${s.logline||"-"}. Opening hook: ${s.hook||"-"}. Open loop: ${s.loop||"-"}. Payoff: ${s.payoff||"-"}. Cliffhanger: ${s.cliff||"-"}. Target length: ${s.len||60} seconds, in shots of up to 8 seconds. Output, with no preamble: 1) a beat sheet following the format; 2) a Markdown shot table with columns Shot, Time, Location, Characters (max 3), Action (one visual beat), Camera, Dialogue (SPEAKER: line, max 12 words), SFX/Music, Transition (Colour Drain, Shard Flash, Hero Wipe, Match Look, Loop Cut or Iris to Shard); 3) narration lines, if the format uses a narrator; 4) a 2-sentence continuity summary.`;
   try{const r=await sampleFn(p,{modelTier:"complex",onText:({text})=>{out.textContent=text}});out.textContent=r.text+(r.truncated?"\n\n[Answer was cut short.]":"");lastOut={kind,text:r.text};$("outBtns").hidden=false}
   catch(e){out.textContent=(e&&e.text)||"";toast(e&&e.code==="not_granted"?"Claude writing isn't allowed in this view.":e&&e.code==="rate_limited"?"Claude is busy. Try again in a minute.":`Claude couldn't answer (${(e&&e.code)||"error"}).`,true)}}

@@ -8,6 +8,12 @@ Words in `[BRACKETS]` are filled from the studio database. Append the style lock
 You are head of story for the Sparkverse, a family animated universe. Canon: [PASTE UNIVERSE + RULES + CAST CARD FOR HERO]. Pitch 5 episode ideas for [SERIES], season [N]. For each give: title, one-line logline, the hero's flaw being tested, the set-piece, the heart moment, the Nullo clue, and a cliffhanger. Every idea must feel different in location and story type (mystery, race, rescue, comedy of errors, competition). No real brands or people.
 ```
 
+## P1-R · Retold pitch (ChatGPT or Claude)
+
+```
+You are head of story for the Sparkverse. Canon: [PASTE UNIVERSE + CAST CARD FOR HERO]. Pitch 5 Retold ideas: a famous story retold with [HERO] in the lead and one big what-if twist. Use only public-domain sources (author died 70+ years ago and first published before 1930, e.g. Alice in Wonderland, the Oz book, Robin Hood, King Arthur, myths, fairy tales) or a generic movie-genre trope (magic school, heist, space rebellion). Never use names, spells, songs, costumes or designs from any film or from a copyrighted book. For each give: title, source (title, author, year) or trope, the what-if in one line, the classic moment we open on, how the hero's flaw bends three familiar beats, the new ending, and the 60-second vertical cut.
+```
+
 ## P2 · Episode script (ChatGPT)
 
 ```

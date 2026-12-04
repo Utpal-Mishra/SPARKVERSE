@@ -1,6 +1,6 @@
-# The four formats
+# The five formats
 
-Every story is one of four formats. Each runs the same **curiosity engine** — open a question, pay it off, open a bigger one — at a different size.
+Every story is one of five formats. Each runs the same **curiosity engine** — open a question, pay it off, open a bigger one — at a different size.
 
 | Format | What it is | Length | Feeling | Job in the universe |
 | --- | --- | --- | --- | --- |
@@ -8,8 +8,9 @@ Every story is one of four formats. Each runs the same **curiosity engine** — 
 | 🎬 **Spotlights** | Short films | 3–10 min (events 15–20) | Complete, emotional | Team-ups, specials, crossover films |
 | 🔗 **Chains** | Short series | 60–90 s parts, 9:16 | "What happened? What's next?" | Binge mysteries that cross heroes over |
 | 🌌 **Sagas** | Series of short films | 3–8 min episodes | Satisfied, and need the next one | Each hero's arc and the clues to the film |
+| 📖 **Retold** | Classic tales, our twist | 3–6 min, 16:9, plus a 60 s vertical cut | "I know this story… wait, what?" | Bring searchers who love famous stories to our heroes |
 
-Funnel: **Sparks** hook → **Chains** binge → **Sagas** subscribe → **Spotlights** pay off.
+Funnel: **Sparks** hook → **Chains** binge → **Sagas** subscribe → **Spotlights** pay off. **Retold** is a second front door: people searching for stories they already love meet our heroes.
 
 ---
 
@@ -84,3 +85,27 @@ First Chain: **The Grey Door** (GD-01…05) — a grey door appears overnight; P
 
 **Two-loop rule:** every episode closes one loop and opens a bigger one.
 Rules: follow the hero's season arc; episode 4 reveals a Nullo clue; paste the previous Summary into P2; cut 3 vertical Sparks per episode; finales tease another hero.
+
+## 📖 Retold — classic tales, our twist
+
+Decided 2026-12-04 (SPV-PRD-DEC-007). Non-canon "Lamplighter's Tales": famous stories with a Sparkverse hero in the lead and one big what-if.
+
+**Source rule (non-negotiable):**
+- ✓ Public-domain works (UK and US): e.g. *Alice's Adventures in Wonderland* (1865), *The Wonderful Wizard of Oz* (1900 book), Robin Hood ballads, King Arthur, early Sherlock Holmes, *The Jungle Book* (1894 book), *Dracula*, *Frankenstein*, Greek and Norse myths, fairy tales.
+- ✓ Generic movie-genre tropes with Sparkverse names: a magic school, a space rebellion, a heist, a dinosaur park.
+- ✗ Copyrighted films or books (e.g. Harry Potter) and anything from a film version of a public-domain story: titles, character names, spells, songs, logos, costumes or designs (e.g. ruby slippers are from the 1939 film; the book has silver shoes).
+- Founder ticks **Rights check** in Notion before a Retold story is Greenlit. When unsure, don't use it.
+
+| % of runtime | Beat |
+| --- | --- |
+| ≤ 10 s | Lamplighter: "You know this story. You don't know this version." |
+| 0–15% | The classic moment everyone recognises, with our hero in the lead |
+| 15–25% | The what-if twist breaks the story |
+| 25–70% | Familiar beats, each bent by the hero's flaw |
+| 70–90% | The classic ending fails; the hero's lesson finds a new one |
+| 90–100% | Lamplighter closes the book; sting hints at the next tale |
+
+Rules: one what-if, stated in the logline; non-canon, so no Nullo clue and any rule of Lumenhaven may bend; title pattern "[Hero] in/of [Place]"; cut one 60 s vertical Spark from each.
+Defaults: Iris to Shard opening and closing; Lamplighter bookends; book-page transition.
+
+First Retold slate: RT-01 Pip in Wonderland · RT-02 Mossy and the Emerald Road · RT-03 Kai of the Greenwood · RT-04 The Academy of Sparks.

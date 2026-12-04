@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-04
+
+### Added
+- Fifth format **Retold**: public-domain classics and movie-genre tropes with a Sparkverse twist (docs/03-formats.md). Notion: Category option, Source story, Rights check, "New Retold" template, RT-01–04.
+- Website: Retold format card, slate entries and P1 prompt rules.
+- Nullo voice saved in ElevenLabs and linked in Notion.
+
+### Decided
+- Keep Cast in the emblem; keep the crystal Prism Core in the story.
+
 ## 2026-12-03 (evening)
 
 ### Added
