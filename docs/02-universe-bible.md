@@ -4,7 +4,7 @@
 
 **Lumenhaven** is a city of floating islands powered by the **Prism Core**. When the Core shatters, its 5 shards fall to 5 islands and each picks an unlikely hero. A grey fog called **Nullo** wants every shard, because it feeds on colour and sound.
 
-**Tone:** Pixar-style warmth with Saturday-morning energy. Every episode has one laugh-out-loud moment, one heart moment and one action set-piece. Audience: family, all ages. YouTube "made for kids": No.
+**Tone:** Warm, heartfelt feature-film feel with Saturday-morning energy. Every episode has one laugh-out-loud moment, one heart moment and one action set-piece. Audience: family, all ages. YouTube "made for kids": No.
 
 > Open decision SPV-PRD-DEC-006: the website now uses a camera-lens emblem; the story still describes a crystal Prism Core.
 

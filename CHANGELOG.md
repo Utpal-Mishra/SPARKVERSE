@@ -7,6 +7,13 @@
 - Website: Retold format card, slate entries and P1 prompt rules.
 - Nullo voice saved in ElevenLabs and linked in Notion.
 
+### Added (16:10 standing rules)
+- docs/11-copyright-policy.md; Rights check gate on every story; "Copyright clear" in all Notion templates and the Studio app review checklist.
+- README standing rules: no copyright issues; sync everything to Asana and GitHub.
+
+### Fixed
+- Removed a film-studio name from the Claude canon prompt and the Notion hub; prompts now forbid naming films, studios, artists or songs.
+
 ### Decided
 - Keep Cast in the emblem; keep the crystal Prism Core in the story.
 

@@ -49,6 +49,10 @@ All times UTC. Source: Claude conversation timestamps and system records. Activi
 | ~15:44 | Decision: Retold = public domain + genre tropes only | Decision | SPV-PRD-DEC-007 |
 | ~15:44 | Notion: Retold option, Source story, Rights check, template, RT-01–04 | Implementation | SPV-PRD-FEAT-006 |
 | 15:45:30 | Website and Studio app republished with Retold | Release | SPV-PRD-FEAT-006 |
+| ~15:52 | Asana and GitHub synced (`f97d0a0`) | Sync | SPV-PM-LOG-001 |
+| 16:10 | Founder: never a copyright issue; sync everything with Asana and GitHub all the time | Requirement | SPV-BIZ-REQ-010, -011 |
+| 16:10–16:11 | Copyright audit: "Pixar" removed from the Claude canon prompt and the Notion hub; prompts now forbid naming films, studios, artists, songs | Fix | SPV-LEG-FEAT-001 |
+| 16:10–16:11 | Copyright gate: Rights check applies to every story; "Copyright clear" added to 5 Notion templates and the Studio app review checklist; docs/11-copyright-policy.md; website republished 16:11:26 | Implementation | SPV-LEG-FEAT-001 |
 
 ## Upcoming (no dates approved)
 
