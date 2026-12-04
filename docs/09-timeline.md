@@ -70,6 +70,7 @@ All times UTC. Source: Claude conversation timestamps and system records. Activi
 | 18:40 | Founder shares 3D Mossy forest/butterfly clip (360x640, 8 s, with audio) and wants high quality. Review: clean, on-model, no text, good acting; one abrupt wide-to-close cut at ~4 s; low resolution only. Decision: 3D | Decision | SPV-PRD-DEC-010 |
 | 18:41–18:43 | Style lock back to 3D (website republished 18:42:06, Notion hub, docs/02, Blueprint); Kai, Zia, Mossy set to Generating; 2D sheets moved to assets/references/2d-superseded | Implementation | SPV-PRD-DEC-010 |
 | 19:14 | Founder shares 6 sheets in 3D. Locked: Mossy, Zia, Kai. Needs small fix: Pip (glove on both hands in back view, left hand in front view), Ember (flame at tail tip in Furious pose). Redo: Nullo (still a 2D paper sketch labelled "green fog"); Nullo prompt rewritten. Files in assets/references/3d | Review | SPV-PRD-TASK-001 |
+| 22:50 | Founder: redo Pip and Ember from scratch in 3D (not edits). Both prompts tightened in Notion and docs/02 (Pip: glove right hand only, bare left arm, every panel; Ember: plain tail tip, no flame/fire/glow) | Decision / prompts | SPV-PRD-TASK-001, SPV-LEG-ISSUE-001 |
 
 ## Upcoming (no dates approved)
 
