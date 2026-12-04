@@ -24,7 +24,23 @@ Each connector asks for permission the first time it is used. Outside Claude the
 | Shots | The story's shots in order; copy each Google Flow prompt with the style lock; set take status; voice a dialogue line with the speaker's saved voice |
 | Review and publish | Claude writes title, description and tags; save them with "made for kids" and synthetic-content flags; 7-point review checklist gates **Approve**; record the YouTube link and mark Published |
 
-## Publishing (first video)
+## Founder walkthrough: website → Google Flow → back to Claude (2026-12-04)
+
+**A. Character reference sheets (do first)**
+1. Open the Sparkverse Studios website → Production office → pick SV-000 → **Cast** tab. Characters in the story are listed first.
+2. Tap **Copy image prompt** on a character card (prompt already includes the style lock).
+3. Open Google Flow (labs.google/flow) → new project "SV-000" → image generation (Nano Banana Pro). Paste, generate, regenerate until the sheet is on-model. Never add film, studio or artist names.
+4. Download the best sheet. Name it `REF_<Character>.png`.
+5. In the Cast tab set the character to **Generating** while working.
+6. Share back: attach the image(s) in the Claude chat (phone works), saying which character. Claude checks it, files it to the character's **Reference sheet** in Notion, sets **Locked**, and logs it in Asana and GitHub. (Or upload it yourself to Notion → Characters → Reference sheet, then tell Claude.)
+
+**B. Shots (after all refs are Locked)**
+1. Website → **Shots** tab → **Copy prompt** for shot 1.
+2. In Flow → video (Veo 3.1, **Ingredients to Video**) → add the reference sheets listed in the prompt as ingredients → paste → generate. 9:16 for Sparks.
+3. Set the shot's take status in the Shots tab; download the best take as `SV-000_S01.mp4`.
+4. Share back: attach the clip in chat (or a Google Drive share link if large) with the shot number. Claude reviews against the shot table and the copyright checklist, records it, and moves the story on.
+
+
 
 Manual: upload in YouTube Studio with the saved title, description, tags and thumbnail, then paste the link into **Mark as published**. Automatic upload through Make is planned (`SPV-AUT-FEAT-003`).
 
