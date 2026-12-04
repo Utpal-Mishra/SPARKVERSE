@@ -69,6 +69,7 @@ All times UTC. Source: Claude conversation timestamps and system records. Activi
 | 18:04 | Founder shares style test: Mossy 2D (forest + butterfly scene) and Mossy 3D (grey background), 8 s each; Founder leans 3D. Review: 3D design looks more premium; but the 3D clip opens on the sheet, has burned-in labels ("FRONT VIEEW", "SHY") and a stray hand at the frame edge, and has no scene, so it is not yet a like-for-like test. 2D clip also opens on a storyboard frame with text. Recommendation: go 3D; make a clean 3D Mossy sheet with no labels and re-run the same butterfly scene to confirm. Files in assets/tests/2026-12-04-style-test | Review | SPV-PRD-DEC-009 |
 | 18:40 | Founder shares 3D Mossy forest/butterfly clip (360x640, 8 s, with audio) and wants high quality. Review: clean, on-model, no text, good acting; one abrupt wide-to-close cut at ~4 s; low resolution only. Decision: 3D | Decision | SPV-PRD-DEC-010 |
 | 18:41–18:43 | Style lock back to 3D (website republished 18:42:06, Notion hub, docs/02, Blueprint); Kai, Zia, Mossy set to Generating; 2D sheets moved to assets/references/2d-superseded | Implementation | SPV-PRD-DEC-010 |
+| 19:14 | Founder shares 6 sheets in 3D. Locked: Mossy, Zia, Kai. Needs small fix: Pip (glove on both hands in back view, left hand in front view), Ember (flame at tail tip in Furious pose). Redo: Nullo (still a 2D paper sketch labelled "green fog"); Nullo prompt rewritten. Files in assets/references/3d | Review | SPV-PRD-TASK-001 |
 
 ## Upcoming (no dates approved)
 
