@@ -65,6 +65,7 @@ All times UTC. Source: Claude conversation timestamps and system records. Activi
 | ~17:44 | Review: all 2D (style lock said 3D); Nullo in pencil-sketch style; Ember too close to a famous video-game creature; Pip's striped shirt recalls a well-known book character and shows two gloves | Review / copyright | SPV-LEG-ISSUE-001 |
 | ~17:45 | Founder: switch to 2D; fix Ember and Pip prompts | Decision | SPV-PRD-DEC-009 |
 | 17:45–17:48 | Style lock changed to 2D (website, Notion hub, docs/02, Blueprint); Pip and Ember prompts updated in Notion; Kai, Zia, Mossy Locked; Pip, Ember, Nullo set to Generating; sheets stored in assets/references; website republished 17:47:44. Notion file upload blocked by network, so files live in GitHub | Implementation | SPV-PRD-TASK-001 |
+| 17:50 | Founder asks 2D vs 3D pros and cons and which works best for video. Answer: 2D wins on sheet consistency, speed and copyright distance; 3D wins on how well Veo animates it and on audience familiarity. Claude corrects its earlier claim that 2D is more consistent in AI video (true for stills, often not for motion). Recommendation: one-shot test in both styles before committing; DEC-009 treated as provisional until then. Awaiting Founder | Discussion | SPV-PRD-DEC-009 |
 
 ## Upcoming (no dates approved)
 
