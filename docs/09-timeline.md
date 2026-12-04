@@ -53,6 +53,8 @@ All times UTC. Source: Claude conversation timestamps and system records. Activi
 | 16:10 | Founder: never a copyright issue; sync everything with Asana and GitHub all the time | Requirement | SPV-BIZ-REQ-010, -011 |
 | 16:10–16:11 | Copyright audit: "Pixar" removed from the Claude canon prompt and the Notion hub; prompts now forbid naming films, studios, artists, songs | Fix | SPV-LEG-FEAT-001 |
 | 16:10–16:11 | Copyright gate: Rights check applies to every story; "Copyright clear" added to 5 Notion templates and the Studio app review checklist; docs/11-copyright-policy.md; website republished 16:11:26 | Implementation | SPV-LEG-FEAT-001 |
+| ~16:14 | Asana synced (+3 records, log); Blueprint tone line cleaned | Sync | SPV-PM-LOG-001 |
+| 16:45 | Founder approves copyright and sync changes; asks what changes if Pip's voice description is reworded. Answer: only the ElevenLabs design text; Pip stays 10 in canon, nothing else changes. Awaiting go-ahead | Discussion | SPV-PRD-TASK-003 |
 
 ## Upcoming (no dates approved)
 
