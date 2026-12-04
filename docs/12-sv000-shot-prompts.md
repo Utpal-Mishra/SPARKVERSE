@@ -4,12 +4,18 @@ Source: Notion Shots database (read 2026-12-04 23:07). Style lock expanded (3D, 
 
 Voice lines are added in the edit (ElevenLabs), never in Flow: shot 2 Nullo "So... much... colour.", shot 7 Pip "Spark it up?", shot 8 Nullo "Five little lights. I'll take them all."
 
-## Shot 01 Lumenhaven at sunset (8 s)
+## Shot 01 Lumenhaven at sunset (8 s) — revised 2026-12-04 23:17 after draft 1
 
-Ingredients: Prism Core location ref
+Ingredients: Prism Core location sheet (make it first, prompt below)
 
 ```
-Slow aerial push-in, golden sunset over a city of floating islands. A giant faceted rainbow crystal floats above a circular plaza, sending soft light beams to every island. Clouds drift below, birds circle. Duration 8 seconds. 9:16 vertical. Style: stylised 3D animated feature look, soft global illumination, rounded shapes, saturated but warm palette, expressive eyes, rich surface texture, cinematic shallow depth of field, 24fps animated film. No text, no labels, no logos, no watermarks. No on-screen text. No dialogue audio.
+Slow, steady aerial push-in toward the crystal, golden sunset over a city of floating islands. The giant faceted crystal from the reference, clear like glass with rainbow light refracting inside, floats and slowly turns a few metres above a circular stone plaza, sending soft light beams to every island. Clouds drift below; only a few small birds glide far in the distance. Duration 8 seconds. 9:16 vertical. Style: stylised 3D animated feature look, soft global illumination, rounded shapes, saturated but warm palette, expressive eyes, rich surface texture, cinematic shallow depth of field, 24fps animated film. No text, no labels, no logos, no watermarks. No on-screen text. No dialogue audio.
+```
+
+### Prism Core location sheet (image, used by shots 1-4)
+
+```
+LOCATION SHEET, The Prism Core: a giant faceted crystal, clear like glass with rainbow light refracting inside it (not painted colour stripes), floating and slowly turning a few metres above a circular stone plaza in the centre of a city of floating islands; soft light beams connect it to distant islands; golden sunset sky. Wide establishing view, plus 2 close-up detail views of the crystal. No characters. Neutral framing, no birds. Style: stylised 3D animated feature look, soft global illumination, rounded shapes, saturated but warm palette, expressive eyes, rich surface texture, cinematic shallow depth of field, 24fps animated film. No text, no labels, no logos, no watermarks.
 ```
 
 ## Shot 02 The fog arrives (8 s)
