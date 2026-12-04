@@ -60,6 +60,7 @@ All times UTC. Source: Claude conversation timestamps and system records. Activi
 | ~17:02 | Fallback: library search. Rejected for copyright/likeness: "Emmaline" (sold as sounding like a film character), "Lulu Lollipop" ("inspired by popular kids characters"). Test line generated with "Candy - Girly and Sweet" (American accent), 2 takes, 436 credits; awaiting Founder pick | Production | SPV-PRD-TASK-003 |
 | 17:10 | Founder: keep Candy, first take. Pip becomes American-accented; Voice ID written to Notion | Decision | SPV-PRD-DEC-008, SPV-PRD-TASK-003 done |
 | 17:14 | Founder asks for the walkthrough: copy prompts from the website, use Google Flow, share results back. Added to docs/10 | Discussion / docs | SPV-PRD-TASK-001, -004 |
+| 17:21 | Founder asks whether to deploy the app. Recommendation: not yet; keep it inside Claude (already live and private) until SV-000 is published and the live check SPV-QA-TEST-004 passes; hosted deploy later with the Make/YouTube automation. Awaiting Founder | Discussion | SPV-ARCH-DEC-002 |
 
 ## Upcoming (no dates approved)
 
