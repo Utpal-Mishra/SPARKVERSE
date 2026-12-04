@@ -55,6 +55,9 @@ All times UTC. Source: Claude conversation timestamps and system records. Activi
 | 16:10–16:11 | Copyright gate: Rights check applies to every story; "Copyright clear" added to 5 Notion templates and the Studio app review checklist; docs/11-copyright-policy.md; website republished 16:11:26 | Implementation | SPV-LEG-FEAT-001 |
 | ~16:14 | Asana synced (+3 records, log); Blueprint tone line cleaned | Sync | SPV-PM-LOG-001 |
 | 16:45 | Founder approves copyright and sync changes; asks what changes if Pip's voice description is reworded. Answer: only the ElevenLabs design text; Pip stays 10 in canon, nothing else changes. Awaiting go-ahead | Discussion | SPV-PRD-TASK-003 |
+| 17:00 | Founder: go ahead with reworded Pip design | Approval | SPV-PRD-TASK-003 |
+| ~17:01 | Pip Voice Design (adult actor, cartoon kid wording) blocked again by ElevenLabs filter; not retried | Issue | SPV-PRD-TASK-003 |
+| ~17:02 | Fallback: library search. Rejected for copyright/likeness: "Emmaline" (sold as sounding like a film character), "Lulu Lollipop" ("inspired by popular kids characters"). Test line generated with "Candy - Girly and Sweet" (American accent), 2 takes, 436 credits; awaiting Founder pick | Production | SPV-PRD-TASK-003 |
 
 ## Upcoming (no dates approved)
 

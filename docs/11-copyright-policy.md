@@ -17,6 +17,7 @@ No process can promise zero claims (Content ID sometimes makes mistakes), but ev
 ## 3. Voices
 - Only voices designed by us in ElevenLabs or from its library under our paid plan.
 - Never clone or imitate a real person's voice (actors, singers, YouTubers).
+- Skip library voices whose description says they sound like a real actor or a film/TV character (e.g. a voice sold as "like Hermione" was rejected on 2026-12-04), and voices "inspired by" named or popular franchises.
 
 ## 4. Music and sound
 - Only music and SFX that we make, or from a tool or library whose licence lets us publish and monetise on YouTube on our current plan. Record the source per story.
