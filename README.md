@@ -36,6 +36,7 @@ Five unlikely heroes, each with their own series, meet in crossover films, MCU-s
 | [`docs/09-timeline.md`](docs/09-timeline.md) | Chronological project history (UTC) |
 | [`docs/10-studio-app.md`](docs/10-studio-app.md) | The Studio app: rooms, integrations, limits |
 | [`docs/11-copyright-policy.md`](docs/11-copyright-policy.md) | Copyright and IP rules every story must pass |
+| [`docs/12-sv000-shot-prompts.md`](docs/12-sv000-shot-prompts.md) | SV-000 shot prompts, copy-ready for Google Flow |
 | [`website/index.html`](website/index.html) | Source of the Sparkverse Studios website and Studio app |
 | [`CHANGELOG.md`](CHANGELOG.md) | Release-style change log |
 

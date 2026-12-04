@@ -495,8 +495,16 @@ async function showPage(){const s=cur(),out=$("out");out.textContent="Loading th
 async function saveFields(){const s=cur(),props={};document.querySelectorAll("#pane-story textarea[data-k]").forEach(t=>{props[PROP[t.dataset.k]]=t.value;s[t.dataset.k]=t.value});
   try{await updPage(hexId(s.url),props);toast(`${s.id} fields saved to Notion`)}catch(e){toast(why(e),true)}}
 
-async function ensureChars(){if(chars)return chars;const p=await call("Notion","notion-query-data-sources",{data:{mode:"rows",data_source_url:CHAR_DS,filter_properties:["Name","Role","Shard","Image prompt","Voice","Voice ID","Ref status"],limit:100}});
-  chars=(rowsFrom(p)||[]).map(r=>({id:hexId(r.url),name:String(r.Name||""),role:String(r.Role||""),shard:String(r.Shard||""),prompt:String(r["Image prompt"]||""),voice:String(r.Voice||""),vid:String(r["Voice ID"]||""),ref:String(r["Ref status"]||"Not started")}));return chars}
+function fetchText(p){if(p==null)return"";if(typeof p==="string")return p;if(typeof p.text==="string")return p.text;if(p.structuredContent)return fetchText(p.structuredContent);if(Array.isArray(p.content))return p.content.map(c=>c&&c.type==="text"?c.text:"").join("\n");return""}
+function unesc(v){return String(v==null?"":v).replace(/<br\s*\/?>/g,"\n").replace(/\\([\[\]|_*])/g,"$1")}
+async function fetchProps(id){let t=fetchText(await call("Notion","notion-fetch",{id}));try{const o=JSON.parse(t);if(o&&typeof o.text==="string")t=o.text}catch(e){}
+  const m=t.match(/<properties>\s*([\s\S]*?)\s*<\/properties>/);if(!m)throw{message:"Could not read that Notion page."};const o=JSON.parse(m[1]);o.url=o.url||id;return o}
+const isQuota=e=>/allowance|usage limit|usage_limit/i.test(JSON.stringify(e&&(e.message||e))||"");
+async function relIds(pageId,prop){const o=await fetchProps(pageId);let v=o[prop];if(typeof v==="string"){try{v=JSON.parse(v)}catch(e){v=[v]}}return(Array.isArray(v)?v:[]).map(hexId).filter(Boolean)}
+async function ensureChars(){if(chars)return chars;let rows;
+  try{rows=rowsFrom(await call("Notion","notion-query-data-sources",{data:{mode:"rows",data_source_url:CHAR_DS,filter_properties:["Name","Role","Shard","Image prompt","Voice","Voice ID","Ref status"],limit:100}}))||[]}
+  catch(e){if(!isQuota(e))throw e;const sid=hexId(cur().url);rows=[];for(const id of await relIds(sid,"Characters"))rows.push(await fetchProps(id));rows.forEach(r=>{for(const k in r)if(typeof r[k]==="string")r[k]=unesc(r[k])});toast("Notion's daily query limit is used up, so the cast was loaded page by page.")}
+  chars=rows.map(r=>({id:hexId(r.url),name:String(r.Name||""),role:String(r.Role||""),shard:String(r.Shard||""),prompt:String(r["Image prompt"]||""),voice:String(r.Voice||""),vid:String(r["Voice ID"]||""),ref:String(r["Ref status"]||"Not started")}));return chars}
 async function renderCast(){const s=cur(),pane=$("pane-cast");if(!mcpNs){pane.innerHTML=`<p class="muted">The cast loads from Notion when this page is open in Claude.</p>`;return}
   if(!chars){pane.innerHTML=`<p class="muted">Loading the cast from Notion…</p>`;try{await ensureChars()}catch(e){pane.innerHTML=`<p class="muted">${esc(why(e))}</p><button class="btn sm" data-act="reloadcast">Try again</button>`;return}}
   const inStory=new Set((s.chars||[]).map(hexId));const list=[...chars].sort((a,b)=>(inStory.has(b.id)-inStory.has(a.id))||((ROLE_ORDER[a.role]??9)-(ROLE_ORDER[b.role]??9)));
@@ -516,9 +524,10 @@ async function findVoices(card){const c=chars.find(x=>x.id===card.dataset.cid),b
 async function loadShots(fresh){const s=cur(),pane=$("pane-shots");if(!mcpNs){pane.innerHTML=`<p class="muted">Shots load from Notion when this page is open in Claude.</p>`;return}
   const sid=hexId(s.url);if(!sid){pane.innerHTML=`<p class="muted">This story has no Notion page yet.</p>`;return}
   if(fresh||shotsFor!==s.id){pane.innerHTML=`<p class="muted">Loading shots from Notion…</p>`;
-    try{const p=await call("Notion","notion-query-data-sources",{data:{mode:"rows",data_source_url:SHOT_DS,filter_properties:["Shot","Shot no","Story","Action","Camera","Dialogue","SFX and music","Shot prompt","Aspect","Take status"],limit:100}});
-      const linked=r=>{let v=r.Story;if(typeof v==="string"){try{v=JSON.parse(v)}catch(e){v=[v]}}return(Array.isArray(v)?v:[]).some(x=>hexId(x)===sid)};
-      shots=(rowsFrom(p)||[]).filter(linked).map(r=>({id:hexId(r.url),name:String(r.Shot||""),no:Number(r["Shot no"])||0,action:String(r.Action||""),camera:String(r.Camera||""),dialogue:String(r.Dialogue||""),sfx:String(r["SFX and music"]||""),prompt:String(r["Shot prompt"]||""),aspect:String(r.Aspect||""),take:String(r["Take status"]||"To generate")})).sort((a,b)=>a.no-b.no);shotsFor=s.id}
+    try{const linked=r=>{let v=r.Story;if(typeof v==="string"){try{v=JSON.parse(v)}catch(e){v=[v]}}return(Array.isArray(v)?v:[]).some(x=>hexId(x)===sid)};let rows;
+      try{rows=(rowsFrom(await call("Notion","notion-query-data-sources",{data:{mode:"rows",data_source_url:SHOT_DS,filter_properties:["Shot","Shot no","Story","Action","Camera","Dialogue","SFX and music","Shot prompt","Aspect","Take status"],limit:100}}))||[]).filter(linked)}
+      catch(e){if(!isQuota(e))throw e;pane.innerHTML=`<p class="muted">Notion's daily query limit is used up, so loading each shot page directly…</p>`;rows=[];for(const id of await relIds(sid,"Shots")){const r=await fetchProps(id);for(const k in r)if(typeof r[k]==="string")r[k]=unesc(r[k]);rows.push(r)}}
+      shots=rows.filter(linked).map(r=>({id:hexId(r.url),name:String(r.Shot||""),no:Number(r["Shot no"])||0,action:String(r.Action||""),camera:String(r.Camera||""),dialogue:String(r.Dialogue||""),sfx:String(r["SFX and music"]||""),prompt:String(r["Shot prompt"]||""),aspect:String(r.Aspect||""),take:String(r["Take status"]||"To generate")})).sort((a,b)=>a.no-b.no);shotsFor=s.id}
     catch(e){pane.innerHTML=`<p class="muted">${esc(why(e))}</p><button class="btn sm" data-act="reloadshots">Try again</button>`;return}}
   if(cur().id!==s.id)return;
   const done=shots.filter(x=>x.take==="Approved").length;
@@ -596,7 +605,7 @@ function apply(rows){const next=rows.filter(r=>r&&r["Story ID"]&&r.Status).map(r
   try{mcp.watchTool("Notion","notion-query-data-sources",{data:{mode:"rows",data_source_url:DS,filter_properties:["Story ID","Title","Status","Category","Logline","Opening hook","Open loop","Payoff","Cliffhanger","Summary","YouTube title","YouTube description","Tags","YouTube URL","Made for kids","Synthetic disclosure","Length (sec)","Characters"],limit:100}},ev=>{
     if(ev&&ev.type==="data"){const rows=rowsFrom(ev.result&&ev.result.payload!==undefined?ev.result.payload:ev.result);
       if(rows&&apply(rows))setSrc(true,`Live from Notion · ${new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"})}`);else setSrc(false,"Connected, but the Stories rows could not be read · showing snapshot")}
-    else if(ev&&ev.type==="error")setSrc(false,"Notion could not be reached · showing last known positions")},{refetchInterval:60000})}
+    else if(ev&&ev.type==="error")setSrc(false,"Notion could not be reached · showing last known positions")},{refetchInterval:900000})}
   catch(e){setSrc(false,"Snapshot of 3 Dec 2026 · Notion not available here")}
 })();
 }
