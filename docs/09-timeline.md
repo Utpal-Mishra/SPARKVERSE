@@ -73,6 +73,7 @@ All times UTC. Source: Claude conversation timestamps and system records. Activi
 | 22:50 | Founder: redo Pip and Ember from scratch in 3D (not edits). Both prompts tightened in Notion and docs/02 (Pip: glove right hand only, bare left arm, every panel; Ember: plain tail tip, no flame/fire/glow) | Decision / prompts | SPV-PRD-TASK-001, SPV-LEG-ISSUE-001 |
 | 23:00 | Founder shares Nullo v3, Pip 3D v2, Ember 3D v2. Claude cleaned the files (Pip: front view + 3 expressions mirrored so the glove is on her right hand everywhere, Laughing panel removed for missing T-shirt, label removed; Ember: labels removed; Nullo: "green fog" note removed). All three Locked: all 6 SV-000 characters now Locked. Clean files in assets/references/3d/locked, originals in 3d/originals | Review / fix | SPV-PRD-TASK-001 |
 | 23:07 | Founder: Shots tab shows no prompts (Notion query allowance used up). Root cause: Studio app polled Notion Stories every 60 s. Fix: poll every 15 min; Shots and Cast fall back to reading pages one by one (notion-fetch) when the allowance is used up. Website republished 23:08:00. Shot prompts also written to docs/12-sv000-shot-prompts.md | Bug / fix | SPV-QA-BUG-004 |
+| 23:10 | Shot 1 draft: Flow offers Veo 3.1 Lite, 1 clip, 9:16, 8 s, 10 credits. Advice: yes for the draft; final take on the full-quality Veo 3.1 model at 1080p | Production | SPV-PRD-TASK-004 |
 
 ## Upcoming (no dates approved)
 
