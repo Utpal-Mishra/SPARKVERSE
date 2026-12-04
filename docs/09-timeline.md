@@ -75,6 +75,7 @@ All times UTC. Source: Claude conversation timestamps and system records. Activi
 | 23:07 | Founder: Shots tab shows no prompts (Notion query allowance used up). Root cause: Studio app polled Notion Stories every 60 s. Fix: poll every 15 min; Shots and Cast fall back to reading pages one by one (notion-fetch) when the allowance is used up. Website republished 23:08:00. Shot prompts also written to docs/12-sv000-shot-prompts.md | Bug / fix | SPV-QA-BUG-004 |
 | 23:10 | Shot 1 draft: Flow offers Veo 3.1 Lite, 1 clip, 9:16, 8 s, 10 credits. Advice: yes for the draft; final take on the full-quality Veo 3.1 model at 1080p | Production | SPV-PRD-TASK-004 |
 | 23:17 | Shot 1 draft 1 reviewed: Retake (crystal looks like painted stripes and sits on a building; little push-in; birds too busy, one crosses the crystal). Prism Core location prompt and shot 1 prompt revised; make the Prism Core sheet first. Clip in assets/shots/SV-000 | Review | SPV-PRD-TASK-004 |
+| 23:19 | Shot 2 draft 1 reviewed: Retake (Nullo off-model: pupils, rubbery face, toothy grin; flowers never turn grey; fog rises as a column). First 4 s usable as B-roll. Prompt revised. Founder is out of Flow credits | Review / blocker | SPV-PRD-TASK-004 |
 
 ## Upcoming (no dates approved)
 

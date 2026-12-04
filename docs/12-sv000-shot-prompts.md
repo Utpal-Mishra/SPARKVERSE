@@ -18,12 +18,12 @@ Slow, steady aerial push-in toward the crystal, golden sunset over a city of flo
 LOCATION SHEET, The Prism Core: a giant faceted crystal, clear like glass with rainbow light refracting inside it (not painted colour stripes), floating and slowly turning a few metres above a circular stone plaza in the centre of a city of floating islands; soft light beams connect it to distant islands; golden sunset sky. Wide establishing view, plus 2 close-up detail views of the crystal. No characters. Neutral framing, no birds. Style: stylised 3D animated feature look, soft global illumination, rounded shapes, saturated but warm palette, expressive eyes, rich surface texture, cinematic shallow depth of field, 24fps animated film. No text, no labels, no logos, no watermarks.
 ```
 
-## Shot 02 The fog arrives (8 s)
+## Shot 02 The fog arrives (8 s) — revised 2026-12-04 23:19 after draft 1
 
-Ingredients: REF_Nullo, Prism Core location ref
+Ingredients: REF_Nullo, Prism Core location sheet
 
 ```
-Low ground-level tracking shot across a stone plaza at sunset. A swirling grey fog creeps forward; every flower it touches drains to grey. In the fog, two hollow white eyes slowly open, and a thin crescent smile appears. Spooky but child-friendly. Duration 8 seconds. 9:16 vertical. Style: stylised 3D animated feature look, soft global illumination, rounded shapes, saturated but warm palette, expressive eyes, rich surface texture, cinematic shallow depth of field, 24fps animated film. No text, no labels, no logos, no watermarks. No on-screen text. No dialogue audio.
+Low ground-level tracking shot across a stone plaza at sunset, flower pots in the foreground. A low, swirling grey fog creeps forward along the ground; every flower it touches slowly drains from bright colour to grey. In the fog, Nullo from the reference forms: soft grey smoke, two hollow glowing white eyes with no pupils, and a thin crescent smile with no teeth. Calm, polite and a little creepy, child-friendly. Duration 8 seconds. 9:16 vertical. Style: stylised 3D animated feature look, soft global illumination, rounded shapes, saturated but warm palette, expressive eyes, rich surface texture, cinematic shallow depth of field, 24fps animated film. No text, no labels, no logos, no watermarks. No on-screen text. No dialogue audio.
 ```
 
 ## Shot 03 The Core shatters (8 s)
