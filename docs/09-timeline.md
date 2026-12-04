@@ -71,6 +71,7 @@ All times UTC. Source: Claude conversation timestamps and system records. Activi
 | 18:41–18:43 | Style lock back to 3D (website republished 18:42:06, Notion hub, docs/02, Blueprint); Kai, Zia, Mossy set to Generating; 2D sheets moved to assets/references/2d-superseded | Implementation | SPV-PRD-DEC-010 |
 | 19:14 | Founder shares 6 sheets in 3D. Locked: Mossy, Zia, Kai. Needs small fix: Pip (glove on both hands in back view, left hand in front view), Ember (flame at tail tip in Furious pose). Redo: Nullo (still a 2D paper sketch labelled "green fog"); Nullo prompt rewritten. Files in assets/references/3d | Review | SPV-PRD-TASK-001 |
 | 22:50 | Founder: redo Pip and Ember from scratch in 3D (not edits). Both prompts tightened in Notion and docs/02 (Pip: glove right hand only, bare left arm, every panel; Ember: plain tail tip, no flame/fire/glow) | Decision / prompts | SPV-PRD-TASK-001, SPV-LEG-ISSUE-001 |
+| 23:00 | Founder shares Nullo v3, Pip 3D v2, Ember 3D v2. Claude cleaned the files (Pip: front view + 3 expressions mirrored so the glove is on her right hand everywhere, Laughing panel removed for missing T-shirt, label removed; Ember: labels removed; Nullo: "green fog" note removed). All three Locked: all 6 SV-000 characters now Locked. Clean files in assets/references/3d/locked, originals in 3d/originals | Review / fix | SPV-PRD-TASK-001 |
 
 ## Upcoming (no dates approved)
 
