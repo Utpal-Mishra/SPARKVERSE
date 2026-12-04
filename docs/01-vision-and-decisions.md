@@ -42,6 +42,7 @@ Original tool plan: ChatGPT scripts, "Google Glow" video, "Evergen" audio, "Canv
 | 2026-12-04 15:33 | SPV-PRD-DEC-006 | Keep the crystal Prism Core in the story; the lens stays the studio emblem only. | Founder |
 | 2026-12-04 ~15:44 | SPV-PRD-DEC-007 | Fifth format **Retold**: public-domain classics and generic movie-genre tropes retold with our heroes and one what-if twist. Copyrighted films (e.g. Harry Potter) excluded because of copyright-strike risk. | Founder |
 
+| 2026-12-04 17:10 | SPV-PRD-DEC-008 | Pip's voice: ElevenLabs library voice "Candy"; Pip's accent changes from British to American (Voice Design blocked twice). First take kept as reference. | Founder |
 | 2026-12-04 16:10 | SPV-BIZ-REQ-010 | Standing rule: never have a copyright issue. Policy in docs/11; Rights check gate on every story. | Founder |
 | 2026-12-04 16:10 | SPV-BIZ-REQ-011 | Standing rule: everything synced with Asana and GitHub all the time. | Founder |
 

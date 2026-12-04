@@ -45,7 +45,7 @@ Five unlikely heroes, each with their own series, meet in crossover films, MCU-s
 - **In progress:** pilot `SV-000 "The Shattering"` — scripted, 8 shot prompts, at stage 3 of 12 (Cast selection).
 - **Next:** first video (SV-000): reference art, voices, shots, edit, manual YouTube upload.
 - **Not started:** Make upload automation.
-- **Open Founder decisions:** Pip voice wording; tool budget; Notion studio location.
+- **Open Founder decisions:** tool budget; Notion studio location.
 
 ## Stack
 

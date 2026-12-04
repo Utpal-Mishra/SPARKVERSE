@@ -6,6 +6,7 @@
 - Fifth format **Retold**: public-domain classics and movie-genre tropes with a Sparkverse twist (docs/03-formats.md). Notion: Category option, Source story, Rights check, "New Retold" template, RT-01–04.
 - Website: Retold format card, slate entries and P1 prompt rules.
 - Nullo voice saved in ElevenLabs and linked in Notion.
+- Pip voice: ElevenLabs library voice "Candy" (American accent), linked in Notion (SPV-PRD-DEC-008).
 
 ### Added (16:10 standing rules)
 - docs/11-copyright-policy.md; Rights check gate on every story; "Copyright clear" in all Notion templates and the Studio app review checklist.

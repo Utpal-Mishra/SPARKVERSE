@@ -44,7 +44,7 @@ Each prompt ends with `[STYLE LOCK]`. Use with Nano Banana Pro; save the result 
 
 | Character | Image prompt | Voice (ElevenLabs Voice Design) |
 | --- | --- | --- |
-| Pip Volt | CHARACTER SHEET, Pip Volt: 10-year-old girl inventor, curly copper hair in a high puff, oversized yellow lightning-bolt goggles on forehead, freckles, gap-toothed grin, navy overalls with tool pockets, yellow sneakers, one mechanical glove that crackles with small blue sparks. Turnaround: front, 3/4, side, back, plus 4 expressions (excited, determined, worried, laughing). Neutral grey background. | Bright, fast-talking 10-year-old girl, slightly raspy, enthusiastic, British accent, rises in pitch when excited. |
+| Pip Volt | CHARACTER SHEET, Pip Volt: 10-year-old girl inventor, curly copper hair in a high puff, oversized yellow lightning-bolt goggles on forehead, freckles, gap-toothed grin, navy overalls with tool pockets, yellow sneakers, one mechanical glove that crackles with small blue sparks. Turnaround: front, 3/4, side, back, plus 4 expressions (excited, determined, worried, laughing). Neutral grey background. | ElevenLabs "Candy - Girly and Sweet" (`Nggzl2QAXh3OijoXD116`), American accent: bright, bubbly, fast, pitch rises when excited. (Changed 2026-12-04 from a British brief, SPV-PRD-DEC-008.) |
 | Mossy | CHARACTER SHEET, Mossy: 3-metre gentle giant made of mossy stone, round body, small flowers and mushrooms growing on shoulders, big shy amber eyes, tiny leaf sprouting from head, moves slowly, hands like smooth river stones. Turnaround plus 4 expressions (shy, happy, scared, brave). Neutral grey background. | Deep, soft, slow, warm male voice, gentle rumble, long pauses, speaks quietly. |
 | Kai Tide | CHARACTER SHEET, Kai Tide: young sea otter standing upright, brown fur with cream belly, oversized blue captain's coat with gold buttons, tricorn hat with a seashell badge, wooden spyglass on belt, cocky grin. Turnaround plus 4 expressions (boastful, panicked, sheepish, heroic). Neutral grey background. | Energetic teenage boy, playful pirate swagger, quick comic timing, voice cracks when panicking. |
 | Ember | CHARACTER SHEET, Ember: tiny dragon the size of a cat, orange-red scales, cream belly, stubby wings too small to fly, oversized white chef's hat, little striped apron, tail tip glows like a coal when angry. Turnaround plus 4 expressions (proud, furious, embarrassed, delighted). Neutral grey background. | Small, fiery, sassy young female voice, quick temper, warm laugh, slight crackle. |
@@ -80,3 +80,10 @@ Each prompt ends with `[STYLE LOCK]`. Use with Nano Banana Pro; save the result 
 | Auntie Noodle's Night Market | Emberside | Lantern-lit night market on a warm volcanic island, red noodle cart with striped awning |
 | Starreach Observatory | Starreach | Domed observatory on the highest island, brass telescope, purple constellation sky |
 | The Grey Drift | Nullo Fog | Island street drained to greyscale, grey fog, one edge still in vivid colour |
+
+## Saved voices (ElevenLabs)
+
+| Character | Voice | voice_id | Saved |
+| --- | --- | --- | --- |
+| Nullo | "Depth" (designed) | `tgyJK3qFTiZpGefKfFTS` | 2026-12-04 |
+| Pip Volt | "Candy - Girly and Sweet" (library, American) | `Nggzl2QAXh3OijoXD116` | 2026-12-04 17:10 |

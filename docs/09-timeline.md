@@ -58,6 +58,7 @@ All times UTC. Source: Claude conversation timestamps and system records. Activi
 | 17:00 | Founder: go ahead with reworded Pip design | Approval | SPV-PRD-TASK-003 |
 | ~17:01 | Pip Voice Design (adult actor, cartoon kid wording) blocked again by ElevenLabs filter; not retried | Issue | SPV-PRD-TASK-003 |
 | ~17:02 | Fallback: library search. Rejected for copyright/likeness: "Emmaline" (sold as sounding like a film character), "Lulu Lollipop" ("inspired by popular kids characters"). Test line generated with "Candy - Girly and Sweet" (American accent), 2 takes, 436 credits; awaiting Founder pick | Production | SPV-PRD-TASK-003 |
+| 17:10 | Founder: keep Candy, first take. Pip becomes American-accented; Voice ID written to Notion | Decision | SPV-PRD-DEC-008, SPV-PRD-TASK-003 done |
 
 ## Upcoming (no dates approved)
 
