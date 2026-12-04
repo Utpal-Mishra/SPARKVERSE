@@ -10,10 +10,10 @@
 
 ## Style lock (paste into every image and video prompt)
 
-Changed 2026-12-04 from a 3D look to clean 2D cartoon (SPV-PRD-DEC-009), to match the first approved reference sheets.
+2026-12-04: briefly switched to 2D (SPV-PRD-DEC-009), then back to 3D after the Mossy style test (SPV-PRD-DEC-010). Quality: test in low/fast, final takes in 1080p 9:16.
 
 ```
-Style: clean 2D cartoon animation, bold dark outlines, soft cel shading, warm saturated palette, expressive eyes, rounded shapes, consistent line weight, 24fps animated film. No text, no labels, no logos, no watermarks.
+Style: stylised 3D animated feature look, soft global illumination, rounded shapes, saturated but warm palette, expressive eyes, rich surface texture, cinematic shallow depth of field, 24fps animated film. No text, no labels, no logos, no watermarks.
 ```
 
 ## Universe rules

@@ -15,6 +15,9 @@
 ### Fixed
 - Removed a film-studio name from the Claude canon prompt and the Notion hub; prompts now forbid naming films, studios, artists or songs.
 
+### Changed (18:40)
+- Art style back to 3D (SPV-PRD-DEC-010) after the Mossy test; 2D sheets superseded. Quality rule: drafts low, finals 1080p.
+
 ### Changed (17:45)
 - Art style: 3D → clean 2D cartoon (SPV-PRD-DEC-009). Ember redesigned; Pip's shirt and glove fixed.
 - Reference sheets: Kai, Zia, Mossy locked (assets/references/approved); Pip, Ember, Nullo v1 rejected (assets/references/rejected).
