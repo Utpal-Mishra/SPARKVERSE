@@ -9,6 +9,9 @@ No process can promise zero claims (Content ID sometimes makes mistakes), but ev
 - **Retold** sources: public domain in the UK and US only (author died 70+ years ago and first published before 1930), or a generic genre trope. Use the original text, never a film version: no names, spells, songs, costumes or designs that a film or later book added.
 - Copyrighted films, books, games and shows (e.g. Harry Potter) are never used, even with a twist, as parody or "fan art".
 
+## 1b. Check every generated image
+- AI output can drift towards famous designs even from an original prompt. Review every sheet and shot for resemblance to known characters (silhouette, colours, signature features) and fix the prompt if it is close. Example 2026-12-04: Ember v1 (orange, cream belly, tail flame) and Pip v1 (red-and-white stripes) were rejected and redesigned (SPV-LEG-ISSUE-001).
+
 ## 2. Prompts (Claude, ChatGPT, Nano Banana Pro, Google Flow, ElevenLabs)
 - Never name a real film, studio, franchise, artist, illustrator, actor, song or copyrighted character in any prompt. Describe the look in plain words ("warm stylised 3D feature-film look").
 - Never ask for a copy or close imitation of an existing design, logo, poster or frame.

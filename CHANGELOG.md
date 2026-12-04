@@ -15,6 +15,10 @@
 ### Fixed
 - Removed a film-studio name from the Claude canon prompt and the Notion hub; prompts now forbid naming films, studios, artists or songs.
 
+### Changed (17:45)
+- Art style: 3D → clean 2D cartoon (SPV-PRD-DEC-009). Ember redesigned; Pip's shirt and glove fixed.
+- Reference sheets: Kai, Zia, Mossy locked (assets/references/approved); Pip, Ember, Nullo v1 rejected (assets/references/rejected).
+
 ### Decided
 - Keep Cast in the emblem; keep the crystal Prism Core in the story.
 

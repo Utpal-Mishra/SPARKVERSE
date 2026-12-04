@@ -61,6 +61,10 @@ All times UTC. Source: Claude conversation timestamps and system records. Activi
 | 17:10 | Founder: keep Candy, first take. Pip becomes American-accented; Voice ID written to Notion | Decision | SPV-PRD-DEC-008, SPV-PRD-TASK-003 done |
 | 17:14 | Founder asks for the walkthrough: copy prompts from the website, use Google Flow, share results back. Added to docs/10 | Discussion / docs | SPV-PRD-TASK-001, -004 |
 | 17:21 | Founder asks whether to deploy the app. Recommendation: not yet; keep it inside Claude (already live and private) until SV-000 is published and the live check SPV-QA-TEST-004 passes; hosted deploy later with the Make/YouTube automation. Awaiting Founder | Discussion | SPV-ARCH-DEC-002 |
+| 17:43 | Founder shares 6 SV-000 reference sheets (Pip, Nullo, Kai, Zia, Ember, Mossy) | Production | SPV-PRD-TASK-001 |
+| ~17:44 | Review: all 2D (style lock said 3D); Nullo in pencil-sketch style; Ember too close to a famous video-game creature; Pip's striped shirt recalls a well-known book character and shows two gloves | Review / copyright | SPV-LEG-ISSUE-001 |
+| ~17:45 | Founder: switch to 2D; fix Ember and Pip prompts | Decision | SPV-PRD-DEC-009 |
+| 17:45–17:48 | Style lock changed to 2D (website, Notion hub, docs/02, Blueprint); Pip and Ember prompts updated in Notion; Kai, Zia, Mossy Locked; Pip, Ember, Nullo set to Generating; sheets stored in assets/references; website republished 17:47:44. Notion file upload blocked by network, so files live in GitHub | Implementation | SPV-PRD-TASK-001 |
 
 ## Upcoming (no dates approved)
 
