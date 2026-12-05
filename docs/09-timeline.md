@@ -83,3 +83,11 @@ All times UTC. Source: Claude conversation timestamps and system records. Activi
 - Build and test the Make upload automation.
 - Pitch remaining Saga episodes.
 - Milestones: SV-000 published; FILM-01 Prism Rising (proposed ~month 6 after launch).
+
+## 2026-12-05 (Europe/London)
+
+| Time | Event | Type | Record |
+| --- | --- | --- | --- |
+| 18:11 | Founder: add a 2D category alongside 3D, with different stories | Requirement | SPV-BIZ-REQ-012 |
+| ~18:13 | Founder: some characters across both 2D and 3D, some unique to each as that line's highlight characters | Decision | SPV-PRD-DEC-011 |
+| 18:13–18:18 | Notion: Stories "Style" field, Characters "Line" field; core 7 set Shared; new characters Glint, Thimble (3D only), Doodle, Crease (2D only); RT-01..04 set 2D, SV-000 3D; new stories DD-01, CR-01 (2D), GL-01 (3D). Studio app: style lock follows the story's Style and the character's Line; cast filtered by line; website note; republished 18:17:54 | Implementation | SPV-PRD-FEAT-007 |

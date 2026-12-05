@@ -253,7 +253,7 @@ footer .disp{font-size:clamp(36px,6vw,64px);margin-top:30px}
 <section class="band" id="formats">
   <p class="eyebrow reveal">The four formats</p>
   <h2 class="disp reveal">Every story has a shape</h2>
-  <p class="lede reveal">Sparks make people curious, Chains make them binge, Sagas make them subscribe, Spotlights are the events that pay it all off, and Retold puts our heroes inside the stories everyone already knows.</p>
+  <p class="lede reveal">Sparks make people curious, Chains make them binge, Sagas make them subscribe, Spotlights are the events that pay it all off, and Retold puts our heroes inside the stories everyone already knows. Every format comes in two looks, cinematic 3D and hand-drawn 2D, each with its own stories: the core cast appears in both, and each look has its own highlight characters.</p>
   <div class="fmts" id="fmts"></div>
 </section>
 
@@ -325,7 +325,7 @@ const SNAP=[["SV-000","The Shattering","Sparks","Cast selection"],["SP-01","What
 ["GD-01","The Door That Wasn't There","Chain","Ideation"],["GD-02","Battering Ram","Chain","Ideation"],["GD-03","Melt It","Chain","Ideation"],["GD-04","Read the Signs","Chain","Ideation"],["GD-05","Knock Knock","Chain","Ideation"],
 ["PB-101","Spark It Up","Saga","Greenlit"],["PB-102","Static Shock","Saga","Ideation"],["PB-103","Blackout","Saga","Ideation"],["PB-104","Grey Lightning","Saga","Ideation"],["MG-101","The Quiet Giant","Saga","Ideation"],["MG-102","MG-102 (pitch with P1)","Saga","Ideation"],["MG-103","MG-103 (pitch with P1)","Saga","Ideation"],["MG-104","MG-104 (pitch with P1)","Saga","Ideation"],
 ["CK-101","Man Overboard","Saga","Ideation"],["CK-102","CK-102 (pitch with P1)","Saga","Ideation"],["CK-103","CK-103 (pitch with P1)","Saga","Ideation"],["CK-104","CK-104 (pitch with P1)","Saga","Ideation"],["EK-101","Too Hot to Handle","Saga","Ideation"],["EK-102","EK-102 (pitch with P1)","Saga","Ideation"],["EK-103","EK-103 (pitch with P1)","Saga","Ideation"],["EK-104","EK-104 (pitch with P1)","Saga","Ideation"],
-["ZN-101","Falling Star","Saga","Ideation"],["ZN-102","ZN-102 (pitch with P1)","Saga","Ideation"],["ZN-103","ZN-103 (pitch with P1)","Saga","Ideation"],["ZN-104","ZN-104 (pitch with P1)","Saga","Ideation"],["TU-01","Steam Team","Spotlight","Ideation"],["FILM-01","Prism Rising","Spotlight","Ideation"],["RT-01","Pip in Wonderland","Retold","Ideation"],["RT-02","Mossy and the Emerald Road","Retold","Ideation"],["RT-03","Kai of the Greenwood","Retold","Ideation"],["RT-04","The Academy of Sparks","Retold","Ideation"]]
+["ZN-101","Falling Star","Saga","Ideation"],["ZN-102","ZN-102 (pitch with P1)","Saga","Ideation"],["ZN-103","ZN-103 (pitch with P1)","Saga","Ideation"],["ZN-104","ZN-104 (pitch with P1)","Saga","Ideation"],["TU-01","Steam Team","Spotlight","Ideation"],["FILM-01","Prism Rising","Spotlight","Ideation"],["RT-01","Pip in Wonderland","Retold","Ideation"],["RT-02","Mossy and the Emerald Road","Retold","Ideation"],["RT-03","Kai of the Greenwood","Retold","Ideation"],["RT-04","The Academy of Sparks","Retold","Ideation"],["DD-01","Doodle Draws a Door","Sparks","Ideation"],["CR-01","The Fox Who Folded","Sparks","Ideation"],["GL-01","The Rainbow Thief","Sparks","Ideation"]]
 .map(([id,title,cat,status])=>({id,title,cat,status,logline:"",url:""}));
 const SLATE=[["SV-000","A Sparkverse Spark","var(--spark)","Origin · 60 sec"],["PB-101","Pip & Bolt · Episode 1","var(--saga)","Saga · 4 min"],["GD-01","The Grey Door · Part 1","var(--chain)","Chain · 5 parts"],["FILM-01","The first crossover film","var(--spot)","Spotlight · 18 min"]];
 const ELEM={Spark:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',Bloom:'<path d="M5 19C5 11 11 5 19 5c0 8-6 14-14 14z"/><path d="M5 19l8-8"/>',Tide:'<path d="M3 10c3-3 6 3 9 0s6 3 9 0"/><path d="M3 15c3-3 6 3 9 0s6 3 9 0"/>',Flame:'<path d="M12 3c3 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-5 3-7 1 2 1 3 3 4 0-3 0-5 0-8z"/>',Glow:'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.3l6-.7z"/>',Villain:'<path d="M3 12c2-4 5-6 9-6s7 2 9 6c-2 4-5 6-9 6s-7-2-9-6z"/><circle cx="12" cy="12" r="2.2"/>'};
@@ -433,6 +433,8 @@ if(reduce||seen){$("intro").remove()}else{
 
 /* ===== Studio app: Notion (database), Claude (writing), ElevenLabs (voices) ===== */
 const SL="Style: stylised 3D animated feature look, soft global illumination, rounded shapes, saturated but warm palette, expressive eyes, rich surface texture, cinematic shallow depth of field, 24fps animated film. No text, no labels, no logos, no watermarks.";
+const SL3=SL,SL2="Style: clean 2D cartoon animation, bold dark outlines, soft cel shading, warm saturated palette, expressive eyes, rounded shapes, consistent line weight, 24fps animated film. No text, no labels, no logos, no watermarks.";
+function slFor(c){const l=c&&c.line;if(l==="2D only")return SL2;if(l==="3D only")return SL3;const s=cur();return s&&s.style==="2D"?SL2:SL3}
 const CANON="Sparkverse is a family animated universe (all ages; warm, heartfelt feature-film feel with Saturday-morning energy). Lumenhaven is a city of floating islands powered by the Prism Core, which shattered into 5 shards that chose 5 heroes: Pip Volt (10, inventor, Spark/electricity, rushes in; robot dog Bolt, Grandpa Rivet, rival Tess Turbo), Mossy (shy moss giant, Bloom/plants; Bea the bee courier, Old Willow), Kai Tide (otter captain, Tide/water, brags and won't ask for help; Shelly the hermit crab, Gulliver the seagull), Ember (tiny dragon chef, Flame, temper; Auntie Noodle the panda, Smudge the raccoon), Zia Starling (11, stargazer, Glow/light, doubts herself; Comet the space cat, Professor Hoot). Villain: Nullo, a polite grey fog that drains colour and sound; henchbot Static. Narrator: The Lamplighter. Rules: a shard works only when its hero acts for someone else; Nullo drains colour first and restoring colour is the victory beat; heroes never permanently lose; each solo series hides one Nullo clue; no real brands, places or people; never name real films, studios, artists, songs or copyrighted characters, and never imitate their designs; no gore or mean humour; every story has a laugh, a heart moment and an action set-piece.";
 const FR={Sparks:"Spark (short video, 15-60 s, vertical 9:16): 0-2 s hook (impossible image or visible question), 2-10 s setup, 10-45 s escalation with 2-3 attempts, 45-55 s payoff with a twist, 55-60 s loop back to the first frame. One hero, no narrator.",
 Chain:"Chain part (60-90 s, vertical 9:16): 0-2 s 'Part N' plus a 2 s recap, 2-8 s new hook, 8-55 s one character's attempt, 55-70 s answer the previous part's question, 70-75 s cliffhanger cut to black. No narrator.",
@@ -466,7 +468,7 @@ async function setStage(i){const s=cur();const name=STAGES[i][0];try{await updPa
 
 function renderStudio(force){const s=cur();if(!s)return;
   $("storySel").innerHTML=stories.map(x=>`<option value="${esc(x.id)}"${x.id===s.id?" selected":""}>${esc(x.id)} · ${esc(x.title)}</option>`).join("");
-  const pill=$("stPill");pill.textContent=`${s.cat} · ${s.status}`;pill.style.background=colOf(s.cat);
+  const pill=$("stPill");pill.textContent=`${s.style||"3D"} · ${s.cat} · ${s.status}`;pill.style.background=colOf(s.cat);
   document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===tab)));
   document.querySelectorAll(".pane").forEach(p=>{p.hidden=p.id!=="pane-"+tab});
   renderStageBar(s);
@@ -502,15 +504,15 @@ async function fetchProps(id){let t=fetchText(await call("Notion","notion-fetch"
 const isQuota=e=>/allowance|usage limit|usage_limit/i.test(JSON.stringify(e&&(e.message||e))||"");
 async function relIds(pageId,prop){const o=await fetchProps(pageId);let v=o[prop];if(typeof v==="string"){try{v=JSON.parse(v)}catch(e){v=[v]}}return(Array.isArray(v)?v:[]).map(hexId).filter(Boolean)}
 async function ensureChars(){if(chars)return chars;let rows;
-  try{rows=rowsFrom(await call("Notion","notion-query-data-sources",{data:{mode:"rows",data_source_url:CHAR_DS,filter_properties:["Name","Role","Shard","Image prompt","Voice","Voice ID","Ref status"],limit:100}}))||[]}
+  try{rows=rowsFrom(await call("Notion","notion-query-data-sources",{data:{mode:"rows",data_source_url:CHAR_DS,filter_properties:["Name","Role","Shard","Image prompt","Voice","Voice ID","Ref status","Line"],limit:100}}))||[]}
   catch(e){if(!isQuota(e))throw e;const sid=hexId(cur().url);rows=[];for(const id of await relIds(sid,"Characters"))rows.push(await fetchProps(id));rows.forEach(r=>{for(const k in r)if(typeof r[k]==="string")r[k]=unesc(r[k])});toast("Notion's daily query limit is used up, so the cast was loaded page by page.")}
-  chars=rows.map(r=>({id:hexId(r.url),name:String(r.Name||""),role:String(r.Role||""),shard:String(r.Shard||""),prompt:String(r["Image prompt"]||""),voice:String(r.Voice||""),vid:String(r["Voice ID"]||""),ref:String(r["Ref status"]||"Not started")}));return chars}
+  chars=rows.map(r=>({id:hexId(r.url),name:String(r.Name||""),role:String(r.Role||""),shard:String(r.Shard||""),prompt:String(r["Image prompt"]||""),voice:String(r.Voice||""),vid:String(r["Voice ID"]||""),ref:String(r["Ref status"]||"Not started"),line:String(r.Line||"")}));return chars}
 async function renderCast(){const s=cur(),pane=$("pane-cast");if(!mcpNs){pane.innerHTML=`<p class="muted">The cast loads from Notion when this page is open in Claude.</p>`;return}
   if(!chars){pane.innerHTML=`<p class="muted">Loading the cast from Notion…</p>`;try{await ensureChars()}catch(e){pane.innerHTML=`<p class="muted">${esc(why(e))}</p><button class="btn sm" data-act="reloadcast">Try again</button>`;return}}
-  const inStory=new Set((s.chars||[]).map(hexId));const list=[...chars].sort((a,b)=>(inStory.has(b.id)-inStory.has(a.id))||((ROLE_ORDER[a.role]??9)-(ROLE_ORDER[b.role]??9)));
+  const inStory=new Set((s.chars||[]).map(hexId));const other=s.style==="2D"?"3D only":"2D only";const list=[...chars].filter(c=>c.line!==other||inStory.has(c.id)).sort((a,b)=>(inStory.has(b.id)-inStory.has(a.id))||((ROLE_ORDER[a.role]??9)-(ROLE_ORDER[b.role]??9)));
   pane.innerHTML=`<p class="muted">${inStory.size?`The ${inStory.size} characters in ${esc(s.id)} come first. `:""}Copy a reference prompt into Nano Banana Pro in Google Flow, attach the sheet to the character in Notion, then set it to Locked. Choose an ElevenLabs voice for every speaking character.</p>
-  <div class="cards">${list.map(c=>`<article class="card${inStory.has(c.id)?" in":""}" data-cid="${esc(c.id||"")}"><h5>${esc(c.name)}</h5><small class="muted">${esc(c.role)} · ${esc(c.shard)}${inStory.has(c.id)?" · in this story":""}</small>
-  <pre>${esc(c.prompt.split("[STYLE LOCK]").join(SL))}</pre><div class="row"><button class="btn sm" data-act="copyprompt">Copy image prompt</button><select data-act2="ref" aria-label="Reference sheet status for ${esc(c.name)}">${["Not started","Generating","Locked"].map(o=>`<option${o===c.ref?" selected":""}>${o}</option>`).join("")}</select></div>
+  <div class="cards">${list.map(c=>`<article class="card${inStory.has(c.id)?" in":""}" data-cid="${esc(c.id||"")}"><h5>${esc(c.name)}</h5><small class="muted">${esc(c.role)} · ${esc(c.line||"Shared")}${c.shard&&c.shard!=="None"?" · "+esc(c.shard):""}${inStory.has(c.id)?" · in this story":""}</small>
+  <pre>${esc(c.prompt.split("[STYLE LOCK]").join(slFor(c)))}</pre><div class="row"><button class="btn sm" data-act="copyprompt">Copy image prompt</button><select data-act2="ref" aria-label="Reference sheet status for ${esc(c.name)}">${["Not started","Generating","Locked"].map(o=>`<option${o===c.ref?" selected":""}>${o}</option>`).join("")}</select></div>
   <p class="muted" style="margin:12px 0 0">Voice: ${esc(c.voice)}</p><div class="row"><input type="text" data-vid value="${esc(c.vid)}" placeholder="ElevenLabs voice ID" aria-label="Voice ID for ${esc(c.name)}" style="flex:1;min-width:150px"><button class="btn sm" data-act="findv">Find voices</button><button class="btn sm" data-act="savev">Save</button></div><div class="vlist"></div></article>`).join("")}</div>`}
 function voicesFrom(p){if(typeof p==="string"){try{p=JSON.parse(p)}catch(e){return[]}}const arr=Array.isArray(p)?p:(p&&(p.voices||p.results||p.data||p.items))||[];
   return arr.filter(v=>v&&(v.voice_id||v.id)).map(v=>({id:String(v.voice_id||v.id),name:String(v.name||v.voice_id||v.id),desc:String(v.description||(v.labels&&typeof v.labels==="object"?Object.values(v.labels).join(", "):"")||"")}))}
@@ -580,10 +582,10 @@ $("studio").addEventListener("click",async e=>{const tb=e.target.closest(".tab")
   if(a==="savef")return saveFields();if(a==="p1"||a==="p2")return writeWith(a);if(a==="page")return showPage();
   if(a==="saveout")return saveOut();if(a==="copyout")return copy(lastOut.text);
   if(a==="reloadcast"){chars=null;return renderCast()}if(a==="reloadshots")return loadShots(true);
-  if(a==="copyprompt"){const c=chars.find(x=>x.id===card.dataset.cid);return copy(c.prompt.split("[STYLE LOCK]").join(SL))}
+  if(a==="copyprompt"){const c=chars.find(x=>x.id===card.dataset.cid);return copy(c.prompt.split("[STYLE LOCK]").join(slFor(c)))}
   if(a==="findv")return findVoices(card);
   if(a==="savev"){const c=chars.find(x=>x.id===card.dataset.cid),v=card.querySelector("[data-vid]").value.trim();try{await updPage(c.id,{"Voice ID":v});c.vid=v;toast(`${c.name}'s voice saved`)}catch(err){toast(why(err),true)}return}
-  if(a==="copyshot"){const sh=shots.find(x=>x.id===card.dataset.sh);return copy(sh.prompt.split("[STYLE LOCK]").join(SL))}
+  if(a==="copyshot"){const sh=shots.find(x=>x.id===card.dataset.sh);return copy(sh.prompt.split("[STYLE LOCK]").join(slFor(null)))}
   if(a==="voice")return voiceLine(card,b);
   if(a==="p8")return metaWith();if(a==="saveyt")return saveYT();
   if(a==="toreview")return setStage(8);
@@ -596,13 +598,13 @@ const setSrc=(on,t)=>{$("dot").className="dot"+(on?" on":"");$("srcText").textCo
 setSrc(false,"Snapshot of 3 Dec 2026 · connecting to Notion…");
 function rowsFrom(p){if(p==null)return null;if(typeof p==="string"){try{p=JSON.parse(p)}catch(e){return null}}if(Array.isArray(p))return p;if(Array.isArray(p.results))return p.results;if(p.structuredContent)return rowsFrom(p.structuredContent);if(Array.isArray(p.content)){for(const c of p.content){if(c&&c.type==="text"){const r=rowsFrom(c.text);if(r)return r}}}return null}
 function apply(rows){const next=rows.filter(r=>r&&r["Story ID"]&&r.Status).map(r=>{let ch=r.Characters;if(typeof ch==="string"){try{ch=JSON.parse(ch)}catch(e){ch=[ch]}}const t=k=>r[k]==null?"":String(r[k]);
-  return {id:t("Story ID"),title:t("Title")||t("Story ID"),cat:t("Category")||"Saga",status:t("Status"),logline:t("Logline"),url:t("url"),hook:t("Opening hook"),loop:t("Open loop"),payoff:t("Payoff"),cliff:t("Cliffhanger"),summary:t("Summary"),yttitle:t("YouTube title"),ytdesc:t("YouTube description"),tags:t("Tags"),yturl:t("YouTube URL"),kids:r["Made for kids"],syn:r["Synthetic disclosure"],len:Number(r["Length (sec)"])||0,chars:Array.isArray(ch)?ch:[]}});
+  return {id:t("Story ID"),title:t("Title")||t("Story ID"),cat:t("Category")||"Saga",status:t("Status"),logline:t("Logline"),url:t("url"),hook:t("Opening hook"),loop:t("Open loop"),payoff:t("Payoff"),cliff:t("Cliffhanger"),summary:t("Summary"),yttitle:t("YouTube title"),ytdesc:t("YouTube description"),tags:t("Tags"),yturl:t("YouTube URL"),kids:r["Made for kids"],syn:r["Synthetic disclosure"],len:Number(r["Length (sec)"])||0,chars:Array.isArray(ch)?ch:[],style:t("Style")||"3D"}});
   if(!next.length)return false;next.sort((a,b)=>a.id.localeCompare(b.id,undefined,{numeric:true}));stories=next;if(!stories.find(s=>s.id===selId))selId=stories[0].id;renderAll();return true}
 (async()=>{
   let mcp=null;try{mcp=window.claude&&window.claude.use?await window.claude.use("mcp"):null}catch(e){mcp=null}
   mcpNs=mcp;renderStudio(true);
   if(!mcp){setSrc(false,"Snapshot of 3 Dec 2026 · open in Claude with Notion connected to go live");return}
-  try{mcp.watchTool("Notion","notion-query-data-sources",{data:{mode:"rows",data_source_url:DS,filter_properties:["Story ID","Title","Status","Category","Logline","Opening hook","Open loop","Payoff","Cliffhanger","Summary","YouTube title","YouTube description","Tags","YouTube URL","Made for kids","Synthetic disclosure","Length (sec)","Characters"],limit:100}},ev=>{
+  try{mcp.watchTool("Notion","notion-query-data-sources",{data:{mode:"rows",data_source_url:DS,filter_properties:["Story ID","Title","Status","Category","Logline","Opening hook","Open loop","Payoff","Cliffhanger","Summary","YouTube title","YouTube description","Tags","YouTube URL","Made for kids","Synthetic disclosure","Length (sec)","Characters","Style"],limit:100}},ev=>{
     if(ev&&ev.type==="data"){const rows=rowsFrom(ev.result&&ev.result.payload!==undefined?ev.result.payload:ev.result);
       if(rows&&apply(rows))setSrc(true,`Live from Notion · ${new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"})}`);else setSrc(false,"Connected, but the Stories rows could not be read · showing snapshot")}
     else if(ev&&ev.type==="error")setSrc(false,"Notion could not be reached · showing last known positions")},{refetchInterval:900000})}

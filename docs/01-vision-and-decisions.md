@@ -42,6 +42,7 @@ Original tool plan: ChatGPT scripts, "Google Glow" video, "Evergen" audio, "Canv
 | 2026-12-04 15:33 | SPV-PRD-DEC-006 | Keep the crystal Prism Core in the story; the lens stays the studio emblem only. | Founder |
 | 2026-12-04 ~15:44 | SPV-PRD-DEC-007 | Fifth format **Retold**: public-domain classics and generic movie-genre tropes retold with our heroes and one what-if twist. Copyrighted films (e.g. Harry Potter) excluded because of copyright-strike risk. | Founder |
 
+| 2026-12-05 18:11 | SPV-PRD-DEC-011 | Two lines: 3D and 2D, each with its own stories. Core cast shared across both; highlight characters unique to each line (proposed: Glint, Thimble for 3D; Doodle, Crease for 2D). | Founder |
 | 2026-12-04 18:40 | SPV-PRD-DEC-010 | Art style back to 3D after the Mossy forest test (supersedes DEC-009). Draft takes in low quality, final takes in 1080p 9:16. All sheets regenerated in 3D with no labels. | Founder |
 | 2026-12-04 ~17:45 | SPV-PRD-DEC-009 (superseded) | Art style switched from 3D to clean 2D cartoon, matching the first approved reference sheets. Ember redesigned and Pip's shirt changed for copyright safety. | Founder |
 | 2026-12-04 17:10 | SPV-PRD-DEC-008 | Pip's voice: ElevenLabs library voice "Candy"; Pip's accent changes from British to American (Voice Design blocked twice). First take kept as reference. | Founder |

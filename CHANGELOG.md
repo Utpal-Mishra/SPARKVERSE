@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-05
+
+### Added
+- Two lines, 3D and 2D (SPV-PRD-DEC-011): Notion Style/Line fields, 2D style lock, highlight characters Glint, Thimble (3D) and Doodle, Crease (2D), new stories DD-01, CR-01, GL-01. Studio app picks the style lock automatically.
+
 ## 2026-12-04
 
 ### Added
