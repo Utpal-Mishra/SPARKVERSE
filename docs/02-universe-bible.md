@@ -97,8 +97,8 @@ Sparkverse makes stories in two looks. Each line has its own stories; a story is
 | Line | Who | Status |
 | --- | --- | --- |
 | Shared (both looks) | Pip Volt, Mossy, Kai Tide, Ember, Zia Starling, Nullo, The Lamplighter | Pip, Mossy, Kai, Ember, Zia, Nullo locked in 3D; 2D v1 sheets of Kai, Zia, Mossy in assets/references/2d-superseded can become the 2D refs |
-| 3D only (highlights) | **Glint**, a hummingbird-sized living crystal sprite born from Prism Core dust; **Thimble**, an ancient clockwork turtle carrying a tiny brass town on his shell | Proposed, sheets not started |
-| 2D only (highlights) | **Doodle**, a living ink blot who redraws himself into any shape; **Crease**, an origami fox who folds flat or into a glider | Proposed, sheets not started |
+| 3D only (highlights) | **Glint**, a hummingbird-sized living crystal sprite born from Prism Core dust; **Thimble**, an ancient clockwork turtle carrying a tiny brass town on his shell | Approved 2026-12-05, sheets not started |
+| 2D only (highlights) | **Doodle**, a living ink blot who redraws himself into any shape; **Crease**, an origami fox who folds flat or into a glider | Approved 2026-12-05, sheets not started |
 
 2D style lock:
 
@@ -106,4 +106,4 @@ Sparkverse makes stories in two looks. Each line has its own stories; a story is
 Style: clean 2D cartoon animation, bold dark outlines, soft cel shading, warm saturated palette, expressive eyes, rounded shapes, consistent line weight, 24fps animated film. No text, no labels, no logos, no watermarks.
 ```
 
-Starting assignment (changeable): Retold tales RT-01 to RT-04 are 2D (storybook look for the Lamplighter's Tales); everything else so far is 3D. New 2D Sparks: DD-01 Doodle Draws a Door, CR-01 The Fox Who Folded. New 3D Spark: GL-01 The Rainbow Thief.
+Confirmed 2026-12-05: the 2D and 3D story line-ups are never the same (for now). Retold tales RT-01 to RT-04 are 2D (storybook look for the Lamplighter's Tales); everything else so far is 3D. New 2D Sparks: DD-01 Doodle Draws a Door, CR-01 The Fox Who Folded. New 3D Spark: GL-01 The Rainbow Thief.

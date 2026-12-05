@@ -34,7 +34,7 @@ Each connector asks for permission the first time it is used. Outside Claude the
 5. In the Cast tab set the character to **Generating** while working.
 6. Share back: attach the image(s) in the Claude chat (phone works), saying which character. Claude checks it, files it to the character's **Reference sheet** in Notion, sets **Locked**, and logs it in Asana and GitHub. (Or upload it yourself to Notion → Characters → Reference sheet, then tell Claude.)
 
-**Quality rule (2026-12-04):** test in Flow's fast/low setting to save credits; once a take is right, make the final in the highest quality and download at 1080p (9:16 for Sparks). YouTube shows Shorts best at 1080×1920.
+**Quality rule (updated 2026-12-05):** Veo 3.1 Fast and Quality were retired on 5 Dec 2026. Draft on Omni Flash 1.2 at 360p; final on Omni Flash 1.2 at 720p with the free 1080p upscale, or Veo 3.1 Lite. See docs/13-credit-playbook.md.
 
 **B. Shots (after all refs are Locked)**
 1. Website → **Shots** tab → **Copy prompt** for shot 1.
